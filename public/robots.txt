@@ -1,0 +1,23 @@
+# robots.txt for DPP WALUBI Official Portal
+# https://walubi.or.id
+
+User-agent: *
+Allow: /
+Allow: /berita/
+Allow: /warta/
+Allow: /artikel/
+Allow: /buku-acara-waisak
+Allow: /majalah
+Allow: /media
+Allow: /tipitaka
+Allow: /dpd
+Allow: /majelis
+Allow: /vihara
+Allow: /uploads/
+
+# Block administrative and private API endpoints
+Disallow: /api/
+Disallow: /admin
+
+# XML Sitemap
+Sitemap: https://walubi.or.id/sitemap.xml

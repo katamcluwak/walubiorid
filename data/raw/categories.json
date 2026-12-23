@@ -1,0 +1,362 @@
+[
+  {
+    "id": 12,
+    "count": 22,
+    "description": "",
+    "link": "https://walubi.or.id/category/artikel-dharma/",
+    "name": "Artikel Dharma",
+    "slug": "artikel-dharma",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/12",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=12"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 284,
+    "count": 12,
+    "description": "",
+    "link": "https://walubi.or.id/category/kcbi/",
+    "name": "KCBI",
+    "slug": "kcbi",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/284",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=284"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 1,
+    "count": 51,
+    "description": "",
+    "link": "https://walubi.or.id/category/uncategorized/",
+    "name": "Uncategorized",
+    "slug": "uncategorized",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/1",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=1"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 110,
+    "count": 24,
+    "description": "",
+    "link": "https://walubi.or.id/category/wacana/",
+    "name": "Wacana",
+    "slug": "wacana",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/110",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=110"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 144,
+    "count": 33,
+    "description": "",
+    "link": "https://walubi.or.id/category/waisak/",
+    "name": "Waisak",
+    "slug": "waisak",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/144",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=144"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "count": 123,
+    "description": "",
+    "link": "https://walubi.or.id/category/warta-dpd-walubi/",
+    "name": "Warta DPD Walubi",
+    "slug": "warta-dpd-walubi",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/6",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=6"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "count": 55,
+    "description": "",
+    "link": "https://walubi.or.id/category/warta-majelis/",
+    "name": "Warta Majelis",
+    "slug": "warta-majelis",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/10",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=10"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "count": 280,
+    "description": "",
+    "link": "https://walubi.or.id/category/berita-harian/",
+    "name": "Warta Walubi",
+    "slug": "berita-harian",
+    "taxonomy": "category",
+    "parent": 0,
+    "meta": [],
+    "_links": {
+      "self": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories/4",
+          "targetHints": {
+            "allow": [
+              "GET"
+            ]
+          }
+        }
+      ],
+      "collection": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/categories"
+        }
+      ],
+      "about": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/taxonomies/category"
+        }
+      ],
+      "wp:post_type": [
+        {
+          "href": "https://walubi.or.id/wp-json/wp/v2/posts?categories=4"
+        }
+      ],
+      "curies": [
+        {
+          "name": "wp",
+          "href": "https://api.w.org/{rel}",
+          "templated": true
+        }
+      ]
+    }
+  }
+]

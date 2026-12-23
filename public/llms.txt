@@ -1,0 +1,27 @@
+# Portal Resmi DPP WALUBI (Perwakilan Umat Buddha Indonesia)
+
+> Wadah kebersamaan majelis-majelis dan organisasi umat Buddha Indonesia yang berlandaskan Pancasila, UUD 1945, dan Dharma luhur Sang Buddha.
+
+## Tentang DPP WALUBI
+- URL Resmi: https://walubi.or.id/
+- Alamat Sekretariat: Gedung BERCA Lantai 2, Jl. Abdul Muis No. 62, Jakarta Pusat, DKI Jakarta 10160
+- Telepon: +62 21 3518 801
+- WhatsApp Hotline Sekretariat: +62 811-1925-828
+
+## Bagian Utama Portal
+- **Beranda** (https://walubi.or.id/): Ringkasan berita terbaru, agenda kegiatan, video dokumentasi, kutipan Dhammapada harian, dan statistik nasional.
+- **Warta & Arsip Berita** (https://walubi.or.id/media): Warta kegiatan nasional DPP WALUBI, berita DPD, berita majelis, dan artikel Dharma.
+- **Profil & Organisasi** (https://walubi.or.id/tentang/profil): Sejarah, AD/ART, struktur pengurus DPP, dewan pengawas/penasihat, himne WALUBI, dan tim sekretariat.
+- **14 Majelis Anggota** (https://walubi.or.id/majelis): Daftar majelis agama Buddha anggota WALUBI beserta profil dan kegiatan masing-masing.
+- **Direktori 20+ DPD WALUBI** (https://walubi.or.id/dpd): Direktori Dewan Pengurus Daerah WALUBI se-Indonesia, pimpinan, alamat sekretariat, dan DPC.
+- **Direktori Vihara & Rumah Ibadah** (https://walubi.or.id/vihara): Direktori rumah ibadah dan vihara dari majelis-majelis anggota se-Indonesia lengkap dengan koordinat peta.
+- **Kitab Suci Tipiṭaka** (https://walubi.or.id/tipitaka): Pembaca Kitab Suci Tipiṭaka Pāḷi–Indonesia dwi-bahasa (interlinear) mencakup Mūla, Aṭṭhakathā, Ṭīkā, dan Añña.
+- **Tri Suci Waisak Nasional** (https://walubi.or.id/waisak): Tema & makna Waisak, rundown acara, live streaming, dan Buku Acara Waisak.
+- **Majalah Digital Warta WALUBI** (https://walubi.or.id/majalah): Arsip majalah & tabloid digital interaktif (flipbook).
+- **Bakti Sosial Kemanusiaan** (https://walubi.or.id/bakti-sosial): Laporan kegiatan bakti sosial kesehatan dan kemanusiaan WALUBI dari tahun ke tahun.
+- **Kalender Liturgis Buddhis** (https://walubi.or.id/liturgi): Jadwal hari raya Buddhis dan hari Uposatha beserta ekspor kalender `.ics`.
+- **Layanan Aspirasi Umat** (https://walubi.or.id/aspirasi): Kanal penyampaian aspirasi, masukan, dan pertanyaan umat ke DPP, DPD, atau Majelis.
+
+## Panduan Crawl & Sitemap
+- Sitemap XML: https://walubi.or.id/sitemap.xml
+- Robots: https://walubi.or.id/robots.txt

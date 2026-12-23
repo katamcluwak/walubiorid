@@ -1,0 +1,391 @@
+{
+  "uid": "anya-vism-0",
+  "titlePali": "Nidānādikathā",
+  "titleId": "Uraian Nidānādi (Nidānādikathā) - Visuddhimagga (Kitab Suci Jalan Pemurnian)",
+  "sectionCategory": "Tipiṭaka Pāḷi",
+  "totalSegments": 54,
+  "cachedAt": "2026-11-27T14:43:44.422Z",
+  "isCustomRevision": true,
+  "lastRevisedAt": "2026-11-27T14:43:44.422Z",
+  "lastRevisedBy": "Administrator DPP WALUBI",
+  "segments": [
+    {
+      "id": "anya-vism-0:3",
+      "verseNumber": 1,
+      "citation": "ANYA-VISM-0 [anya-vism-0:3]",
+      "pali": "Nidānādikathā",
+      "indo": "Uraian Nidānādi (Nidānādikathā)"
+    },
+    {
+      "id": "anya-vism-0:4",
+      "verseNumber": 2,
+      "citation": "ANYA-VISM-0 [anya-vism-0:4]",
+      "pali": "Sīle  patiṭṭhāya naro sapañño, cittaṃ paññañca bhāvayaṃ;",
+      "indo": "Sīle patiṭṭhāya naro sapañño, cittaṃ paññañca bhāvayaṃ;"
+    },
+    {
+      "id": "anya-vism-0:5",
+      "verseNumber": 3,
+      "citation": "ANYA-VISM-0 [anya-vism-0:5]",
+      "pali": "Ātāpī nipako bhikkhu, so imaṃ vijaṭaye jaṭanti. (saṃ. ni. 1.23);",
+      "indo": "Ātāpī nipako bhikkhu, jadi imaṃ vijaṭaye jaṭanti. (saṃ.ni.1.23);"
+    },
+    {
+      "id": "anya-vism-0:6",
+      "verseNumber": 4,
+      "citation": "ANYA-VISM-0 [anya-vism-0:6]",
+      "pali": "Iti hidaṃ vuttaṃ, kasmā panetaṃ vuttaṃ, bhagavantaṃ kira sāvatthiyaṃ viharantaṃ rattibhāge aññataro devaputto upasaṅkamitvā attano saṃsayasamugghāṭatthaṃ –",
+      "indo": "Iti hidaṃ vuttaṃ, kasmā panetaṃ vuttaṃ, bhagavantaṃ kira sāvatthiyaṃ viharantaṃ rattibhāge aññataro devaputto upasaṅkamitvā attano saṃsayasamugghāṭatthaṃ –"
+    },
+    {
+      "id": "anya-vism-0:7",
+      "verseNumber": 5,
+      "citation": "ANYA-VISM-0 [anya-vism-0:7]",
+      "pali": "Antojaṭā bahijaṭā, jaṭāya jaṭitā pajā;",
+      "indo": "Antojaṭā bahijaṭā, jaṭāya jaṭitā pajā"
+    },
+    {
+      "id": "anya-vism-0:8",
+      "verseNumber": 6,
+      "citation": "ANYA-VISM-0 [anya-vism-0:8]",
+      "pali": "Taṃ taṃ gotama pucchāmi, ko imaṃ vijaṭaye jaṭanti. (saṃ. ni. 1.23) –",
+      "indo": "Taṃ taṃ gotama pucchāmi, ko imaṃ vijaṭaye jaṭanti. (saṃ.ni.1.23) –"
+    },
+    {
+      "id": "anya-vism-0:9",
+      "verseNumber": 7,
+      "citation": "ANYA-VISM-0 [anya-vism-0:9]",
+      "pali": "Imaṃ  pañhaṃ pucchi. Tassāyaṃ saṅkhepattho – jaṭāti taṇhāya jāliniyā etaṃ adhivacanaṃ. Sā hi rūpādīsu ārammaṇesu heṭṭhupariyavasena punappunaṃ uppajjanato saṃsibbanaṭṭhena veḷugumbādīnaṃ sākhājālasaṅkhātā jaṭā viyāti jaṭā, sā panesā sakaparikkhāraparaparikkhāresu sakaattabhāvaparaattabhāvesu ajjhattikāyatanabāhirāyatanesu ca uppajjanato antojaṭā bahijaṭāti vuccati. Tāya evaṃ uppajjamānāya jaṭāya jaṭitā pajā. Yathā nāma veḷugumbajaṭādīhi veḷuādayo, evaṃ tāya taṇhājaṭāya sabbāpi ayaṃ sattanikāyasaṅkhātā pajā jaṭitā vinaddhā, saṃsibbitāti attho. Yasmā ca evaṃ jaṭitā. Taṃ taṃ gotama pucchāmīti tasmā taṃ pucchāmi. Gotamāti bhagavantaṃ gottena ālapati. Ko imaṃ vijaṭaye jaṭanti imaṃ evaṃ tedhātukaṃ jaṭetvā ṭhitaṃ jaṭaṃ ko vijaṭeyya, vijaṭetuṃ ko samatthoti pucchati.",
+      "indo": "Imaṃ pañhaṃ pucchi. Tassāyaṃ saṅkhepattho – jaṭāti taṇhāya jāliniyā etaṃ adhivacanaṃ. Sā hi rūpādīsu ārammaṇesu heṭṭhupariyavasena punappunaṃ uppajjanato saṃsibbanaṭṭhena veḷugumbādīnaṃ sākhājālasaṅkhātā jaṭā viyāti jaṭā, sā panesā sakaparikkhāraparaparikkhāresu sakaattabhāvaparaattabhāvesu ajjhattikāyatanabāhirāyatanesu ca uppajjanato antojaṭā bahijaṭāti vuccati. Tāya evaṃ uppajjamānāya jaṭāya jaṭitā pajā. Yathā nāma veḷugumbajaṭādīhi veḷuādayo, evaṃ tāya taṇhājaṭāya sabbāpi ayaṃ sattanikāyasaṅkhātā pajā jaṭitā vinaddhā, saṃsibbitāti attho. Yasmā ca evaṃ jaṭitā. Taṃ taṃ gotama pucchāmīti tasmā taṃ pucchāmi. Gotamāti bhagavantaṃ geta ālapati. Ko imaṃ vijaṭaye jaṭanti imaṃ evaṃ tedhātukaṃ jaṭetvā ṭhitaṃ jaṭaṃ ko vijaṭeyya, vijaṭetuṃ ko samatthoti pucchati."
+    },
+    {
+      "id": "anya-vism-0:10",
+      "verseNumber": 8,
+      "citation": "ANYA-VISM-0 [anya-vism-0:10]",
+      "pali": "Evaṃ  puṭṭho panassa sabbadhammesu appaṭihatañāṇacāro devadevo sakkānaṃ atisakko brahmānaṃ atibrahmā catuvesārajjavisārado dasabaladharo anāvaraṇañāṇo samantacakkhu bhagavā tamatthaṃ vissajjento –",
+      "indo": "Evaṃ puṭṭho panassa sabbadhammesu appaṭihatañāṇacāro devadevo sakkānaṃ atisakko brahmānaṃ atibrahmā catuvesārajjavisārado dasabaladharo anāvaraṇañāṇo samantacakkhu bhagavā tamatthaṃ vissajjento –"
+    },
+    {
+      "id": "anya-vism-0:11",
+      "verseNumber": 9,
+      "citation": "ANYA-VISM-0 [anya-vism-0:11]",
+      "pali": "Sīle patiṭṭhāya naro sapañño, cittaṃ paññañca bhāvayaṃ;",
+      "indo": "Naskah Sīle patiṭṭhāya naro sapañño, cittaṃ paññañca bhāvayaṃ;"
+    },
+    {
+      "id": "anya-vism-0:12",
+      "verseNumber": 10,
+      "citation": "ANYA-VISM-0 [anya-vism-0:12]",
+      "pali": "Ātāpī nipako bhikkhu, so imaṃ vijaṭaye jaṭanti. –",
+      "indo": "Ātāpī nipako bhikkhu, jadi imaṃ vijaṭaye jaṭanti. –"
+    },
+    {
+      "id": "anya-vism-0:13",
+      "verseNumber": 11,
+      "citation": "ANYA-VISM-0 [anya-vism-0:13]",
+      "pali": "Imaṃ gāthamāha.",
+      "indo": "Imaṃ gāthamāha."
+    },
+    {
+      "id": "anya-vism-0:14",
+      "verseNumber": 12,
+      "citation": "ANYA-VISM-0 [anya-vism-0:14]",
+      "pali": "Imissā dāni gāthāya, kathitāya mahesinā;",
+      "indo": "Dalam Imissā, bahasa Denmark gāthāya, kathitāya mahesinā"
+    },
+    {
+      "id": "anya-vism-0:15",
+      "verseNumber": 13,
+      "citation": "ANYA-VISM-0 [anya-vism-0:15]",
+      "pali": "Vaṇṇayanto yathābhūtaṃ, atthaṃ sīlādibhedanaṃ.",
+      "indo": "Vaṇṇayanto yathābhūtaṃ, atthaṃ sīlādibhedanaṃ."
+    },
+    {
+      "id": "anya-vism-0:16",
+      "verseNumber": 14,
+      "citation": "ANYA-VISM-0 [anya-vism-0:16]",
+      "pali": "Sudullabhaṃ labhitvāna, pabbajjaṃ jinasāsane;",
+      "indo": "Naskah Sudullabhaṃ labhitvāna, pabbajjaṃ jinasāsane;"
+    },
+    {
+      "id": "anya-vism-0:17",
+      "verseNumber": 15,
+      "citation": "ANYA-VISM-0 [anya-vism-0:17]",
+      "pali": "Sīlādisaṅgahaṃ khemaṃ, ujuṃ maggaṃ visuddhiyā.",
+      "indo": "Sīlādisaṅgahaṃ khemaṃ, ujuṃ maggaṃ visuddhiyā."
+    },
+    {
+      "id": "anya-vism-0:18",
+      "verseNumber": 16,
+      "citation": "ANYA-VISM-0 [anya-vism-0:18]",
+      "pali": "Yathābhūtaṃ ajānantā, suddhikāmāpi ye idha;",
+      "indo": "Yathābhūtaṃ ajānantā, suddhikāmāpi ye"
+    },
+    {
+      "id": "anya-vism-0:19",
+      "verseNumber": 17,
+      "citation": "ANYA-VISM-0 [anya-vism-0:19]",
+      "pali": "Visuddhiṃ nādhigacchanti, vāyamantāpi yogino.",
+      "indo": "Visuddhiṃ nādhigacchanti, vāyamantāpi yogino."
+    },
+    {
+      "id": "anya-vism-0:20",
+      "verseNumber": 18,
+      "citation": "ANYA-VISM-0 [anya-vism-0:20]",
+      "pali": "Tesaṃ  pāmojjakaraṇaṃ, suvisuddhavinicchayaṃ;",
+      "indo": "Tesaṃ pāmojjakaraṇaṃ, suvisuddhavinicchayaṃ;"
+    },
+    {
+      "id": "anya-vism-0:21",
+      "verseNumber": 19,
+      "citation": "ANYA-VISM-0 [anya-vism-0:21]",
+      "pali": "Mahāvihāravāsīnaṃ, desanānayanissitaṃ.",
+      "indo": "Mahāvihāravāsīnaṃ, desanānayanissitaṃ."
+    },
+    {
+      "id": "anya-vism-0:22",
+      "verseNumber": 20,
+      "citation": "ANYA-VISM-0 [anya-vism-0:22]",
+      "pali": "Visuddhimaggaṃ bhāsissaṃ, taṃ me sakkacca bhāsato;",
+      "indo": "Naskah Visuddhimaggaṃ bhāsissaṃ, taṃ me sakkacca bhāsato;"
+    },
+    {
+      "id": "anya-vism-0:23",
+      "verseNumber": 21,
+      "citation": "ANYA-VISM-0 [anya-vism-0:23]",
+      "pali": "Visuddhikāmā sabbepi, nisāmayatha sādhavoti.",
+      "indo": "Visuddhikāmā sabbepi, nisāmayatha sādhavoti."
+    },
+    {
+      "id": "anya-vism-0:24",
+      "verseNumber": 22,
+      "citation": "ANYA-VISM-0 [anya-vism-0:24]",
+      "pali": "Tattha visuddhīti sabbamalavirahitaṃ accantaparisuddhaṃ nibbānaṃ veditabbaṃ. Tassā visuddhiyā maggoti visuddhimaggo. Maggoti adhigamūpāyo vuccati. Taṃ visuddhimaggaṃ bhāsissāmīti attho.",
+      "indo": "Tattha visuddhīti sabbamalavirahitaṃ accantaparisuddhaṃ nibbānaṃ veditabbaṃ. Tassā visuddhiyā maggoti visuddhimaggo. Maggoti adhigamūpāyo vuccati. Taṃ visuddhimaggaṃ bhāsissāmīti attho."
+    },
+    {
+      "id": "anya-vism-0:25",
+      "verseNumber": 23,
+      "citation": "ANYA-VISM-0 [anya-vism-0:25]",
+      "pali": "So panāyaṃ visuddhimaggo katthaci vipassanāmattavaseneva desito. Yathāha –",
+      "indo": "Jadi panāyaṃ visuddhimaggo katthaci vipassanāmattavaseneva desito. Yathāha –"
+    },
+    {
+      "id": "anya-vism-0:26",
+      "verseNumber": 24,
+      "citation": "ANYA-VISM-0 [anya-vism-0:26]",
+      "pali": "‘‘Sabbe saṅkhārā aniccāti, yadā paññāya passati;",
+      "indo": "''Sabbe saṅkhārā aniccāti, yadā paññāya passati;"
+    },
+    {
+      "id": "anya-vism-0:27",
+      "verseNumber": 25,
+      "citation": "ANYA-VISM-0 [anya-vism-0:27]",
+      "pali": "Atha nibbindati dukkhe, esa maggo visuddhiyā’’ti. (dha. pa. 277);",
+      "indo": "Atha nibbindati dukkhe, esa maggo visuddhiyā’’ti. (dha.pa.277);"
+    },
+    {
+      "id": "anya-vism-0:28",
+      "verseNumber": 26,
+      "citation": "ANYA-VISM-0 [anya-vism-0:28]",
+      "pali": "Katthaci jhānapaññāvasena. Yathāha –",
+      "indo": "Katthāci jhānapaññavasena. Yathāha –"
+    },
+    {
+      "id": "anya-vism-0:29",
+      "verseNumber": 27,
+      "citation": "ANYA-VISM-0 [anya-vism-0:29]",
+      "pali": "‘‘Yamhi jhānañca paññā ca, sa ve nibbānasantike’’ti. (dha. pa. 372);",
+      "indo": "''Yamhi jhānañca paññā ca, sa ve nibbānasantike''ti. (dha.pa.372);"
+    },
+    {
+      "id": "anya-vism-0:30",
+      "verseNumber": 28,
+      "citation": "ANYA-VISM-0 [anya-vism-0:30]",
+      "pali": "Katthaci kammādivasena. Yathāha –",
+      "indo": "Naskah Katthaci kammādivasena. Yathāha –"
+    },
+    {
+      "id": "anya-vism-0:31",
+      "verseNumber": 29,
+      "citation": "ANYA-VISM-0 [anya-vism-0:31]",
+      "pali": "‘‘Kammaṃ  vijjā ca dhammo ca, sīlaṃ jīvitamuttamaṃ;",
+      "indo": "''Kammaṃ vijjā ca dhammo ca, sīlaṃ jīvitamuttamaṃ;"
+    },
+    {
+      "id": "anya-vism-0:32",
+      "verseNumber": 30,
+      "citation": "ANYA-VISM-0 [anya-vism-0:32]",
+      "pali": "Etena maccā sujjhanti, na gottena dhanena vā’’ti. (ma. ni. 3.387; saṃ. ni. 1.48);",
+      "indo": "Etena maccā sujjhanti, na geta dhanena vā’’ti. (ma.ni.3.387; saṃ.ni.1.48);"
+    },
+    {
+      "id": "anya-vism-0:33",
+      "verseNumber": 31,
+      "citation": "ANYA-VISM-0 [anya-vism-0:33]",
+      "pali": "Katthaci sīlādivasena. Yathāha –",
+      "indo": "Katthāci sīlādivasena. Yathāha –"
+    },
+    {
+      "id": "anya-vism-0:34",
+      "verseNumber": 32,
+      "citation": "ANYA-VISM-0 [anya-vism-0:34]",
+      "pali": "‘‘Sabbadā  sīlasampanno, paññavā susamāhito;",
+      "indo": "''Sabbadā sīlasampanno, paññavā susamāhito;"
+    },
+    {
+      "id": "anya-vism-0:35",
+      "verseNumber": 33,
+      "citation": "ANYA-VISM-0 [anya-vism-0:35]",
+      "pali": "Āraddhavīriyo pahitatto, oghaṃ tarati duttara’’nti. (saṃ. ni. 1.96);",
+      "indo": "Āraddhavīriyo pahitatto, oghaṃ tarati duttara''nti. (saṃ.ni.1.96);"
+    },
+    {
+      "id": "anya-vism-0:36",
+      "verseNumber": 34,
+      "citation": "ANYA-VISM-0 [anya-vism-0:36]",
+      "pali": "Katthaci satipaṭṭhānādivasena. Yathāha –",
+      "indo": "Naskah Katthaci satipaṭṭhānādivasena. Yathāha –"
+    },
+    {
+      "id": "anya-vism-0:37",
+      "verseNumber": 35,
+      "citation": "ANYA-VISM-0 [anya-vism-0:37]",
+      "pali": "‘‘Ekāyano ayaṃ, bhikkhave, maggo sattānaṃ visuddhiyā…pe… nibbānassa sacchikiriyāya, yadidaṃ cattāro satipaṭṭhānā’’ti (dī. ni. 2.373).",
+      "indo": "‘‘Ekāyano ayaṃ, bhikkhave, maggo sattānaṃ visuddhiyā…pe… nibbānassa sachikiriyāya, yadidaṃ cattāro satipaṭṭhānā’’ti (dī. ni. 2.373)."
+    },
+    {
+      "id": "anya-vism-0:38",
+      "verseNumber": 36,
+      "citation": "ANYA-VISM-0 [anya-vism-0:38]",
+      "pali": "Sammappadhānādīsupi eseva nayo. Imasmiṃ pana pañhābyākaraṇe sīlādivasena desito.",
+      "indo": "Sammappadhānādīsupi eseva nayo. Imasmiṃ pana pañhābyākaraṇe sīlādivasena desito."
+    },
+    {
+      "id": "anya-vism-0:39",
+      "verseNumber": 37,
+      "citation": "ANYA-VISM-0 [anya-vism-0:39]",
+      "pali": "Tatrāyaṃ saṅkhepavaṇṇanā – sīle patiṭṭhāyāti sīle ṭhatvā, sīlaṃ paripūrayamānoyeva cettha sīle ṭhitoti vuccati. Tasmā sīlaparipūraṇena sīle patiṭṭhahitvāti ayamettha attho. Naroti satto. Sapaññoti kammajatihetukapaṭisandhipaññāya paññavā. Cittaṃ paññañca bhāvayanti samādhiñceva vipassanañca bhāvayamāno, cittasīsena hettha samādhi niddiṭṭho. Paññānāmena ca vipassanāti. Ātāpīti vīriyavā. Vīriyañhi kilesānaṃ ātāpanaparitāpanaṭṭhena ātāpoti vuccati. Tadassa atthīti ātāpī. Nipakoti nepakkaṃ vuccati paññā, tāya samannāgatoti attho. Iminā padena pārihārikapaññaṃ dasseti. Imasmiñhi pañhābyākaraṇe tikkhattuṃ paññā āgatā. Tattha paṭhamā jātipaññā, dutiyā vipassanāpaññā, tatiyā sabbakiccapariṇāyikā pārihārikapaññā. Saṃsāre bhayaṃ ikkhatīti bhikkhu. So imaṃ vijaṭaye jaṭanti so iminā ca sīlena iminā ca cittasīsena niddiṭṭhasamādhinā imāya ca tividhāya paññāya iminā ca ātāpenāti chahi dhammehi samannāgato bhikkhu. Seyyathāpi nāma puriso pathaviyaṃ patiṭṭhāya  sunisitaṃ satthaṃ ukkhipitvā mahantaṃ veḷugumbaṃ vijaṭeyya, evameva sīlapathaviyaṃ patiṭṭhāya samādhisilāyaṃ sunisitaṃ vipassanāpaññāsatthaṃ vīriyabalapaggahitena pārihārikapaññāhatthena ukkhipitvā sabbampi taṃ attano santāne patitaṃ taṇhājaṭaṃ vijaṭeyya sañchindeyya sampadāleyya. Maggakkhaṇe panesa taṃ jaṭaṃ vijaṭeti nāma. Phalakkhaṇe vijaṭitajaṭo sadevakassa lokassa aggadakkhiṇeyyo hoti. Tenāha bhagavā –",
+      "indo": "Tatrāyaṃ saṅkhepavaṇṇanā – sīle patiṭṭhāyāti sīle ṭhatvā, sīlaṃ paripūrayamānoyeva cettha sīle ṭhitoti vuccati. Tasmā sīlaparipūraṇena sīle patiṭṭhahitvāti ayamettha attho. Naroti satto. Sapaññoti kammajatihetukapaṭisandhipaññāya paññavā. Cittaṃ paññañca bhāvayanti samādhiñceva vipassanañca bhāvayamāno, cittasīsena hettha samādhi niddiṭṭho. Paññānāmena ca vipassanāti. Ātāpīti vīriyavā. Vīriyañhi kilesānaṃ ātāpanaparitāpanaṭṭhena ātāpoti vuccati. Tadassa atthīti ātāpī. Nipakoti nepakkaṃ vuccati paññā, tāya samannāgatoti attho. Iminā padena pārihārikapaññaṃ dasseti. Imasmiñhi pañhābyākaraṇe tikkhattuṃ paññā āgatā. Tattha paṭhamā jātipaññā, dutiyā vipassanāpaññā, tatiyā sabbakiccapariṇāyikā pārihārikapaññā. Bhikkhu Saṃsāre bhayaṃ ikkhatīti. Jadi imaṃ vijaṭaye jaṭanti so iminā ca sīlena iminā ca cittasīsena niddiṭṭhasamādhinā imāya ca tividhāya paññāya iminā ca ātāpenāti chahi dhammehi samannāgato bhikkhu. Seyyathāpi nāma puriso pathaviyaṃ patiṭṭhāya sunisitaṃ satthaṃ ukkhipitvā mahantaṃ veḷugumbaṃ vijaṭeyya, evameva sīlapathaviyaṃ patiṭṭhāya samādhisilāyaṃ sunisitaṃ vipassanāpaññāsatthaṃ vīriyabalapaggahitena pārihārikapaññāhatthena ukkhipitvā sabbampi taṃ attano santāne patitaṃ taṇhājaṭaṃ vijaṭeyya sañchindeyya sampadāleyya. Maggakkhaṇe panesa taṃ jaṭaṃ vijaṭeti nama. Phalakkhaṇe vijaṭitajaṭo sadevakassa lokassa aggadakhiṇeyyo hoti. Tenāha bhagavā –"
+    },
+    {
+      "id": "anya-vism-0:40",
+      "verseNumber": 38,
+      "citation": "ANYA-VISM-0 [anya-vism-0:40]",
+      "pali": "‘‘Sīle  patiṭṭhāya naro sapañño, cittaṃ paññañca bhāvayaṃ;",
+      "indo": "‘‘Sīle patiṭṭhāya naro sapañño, cittaṃ paññañca bhāvayaṃ;"
+    },
+    {
+      "id": "anya-vism-0:41",
+      "verseNumber": 39,
+      "citation": "ANYA-VISM-0 [anya-vism-0:41]",
+      "pali": "Ātāpī nipako bhikkhu, so imaṃ vijaṭaye jaṭa’’nti. (saṃ. ni. 1.23);",
+      "indo": "Ātāpī nipako bhikkhu, jadi imaṃ vijaṭaye jaṭa’’nti. (saṃ.ni.1.23);"
+    },
+    {
+      "id": "anya-vism-0:42",
+      "verseNumber": 40,
+      "citation": "ANYA-VISM-0 [anya-vism-0:42]",
+      "pali": "Tatrāyaṃ yāya paññāya sapaññoti vutto, tatrāssa karaṇīyaṃ natthi. Purimakammānubhāveneva hissa sā siddhā. Ātāpī nipakoti ettha vuttavīriyavasena pana tena sātaccakārinā paññāvasena ca sampajānakārinā hutvā sīle patiṭṭhāya cittapaññāvasena vuttā samathavipassanā bhāvetabbāti imamatra bhagavā sīlasamādhipaññāmukhena visuddhimaggaṃ dasseti.",
+      "indo": "Tatrāyaṃ yāya paññāya sapaññoti vutto, tatrāssa karaṇīyaṃ natthi. Purimakammānubhāveneva hissa sā siddhā. Ātāpī nipakoti ettha vuttavīriyavasena pana tena sataccakārinā paññāvasena ca sampajānakārinā hutvā sīle patiṭṭhāya cittapaññāvasena vuttā samathavipassanā bhāvetabbāti imamatra bhagavā sīlasamādhipaññāmukhena visuddhimaggaṃ dasseti."
+    },
+    {
+      "id": "anya-vism-0:43",
+      "verseNumber": 41,
+      "citation": "ANYA-VISM-0 [anya-vism-0:43]",
+      "pali": "Ettāvatā hi tisso sikkhā, tividhakalyāṇaṃ sāsanaṃ, tevijjatādīnaṃ upanissayo, antadvayavajjanamajjhimapaṭipattisevanāni, apāyādisamatikkamanupāyo, tīhākārehi kilesappahānaṃ, vītikkamādīnaṃ paṭipakkho, saṃkilesattayavisodhanaṃ, sotāpannādibhāvassa ca kāraṇaṃ pakāsitaṃ hoti.",
+      "indo": "Ettāvatā hi tisso sikkhā, tividhakalyāṇaṃ sāsanaṃ, tevijjatādīnaṃ upanissayo, antadvayavajjanamajjhimapaṭipattisevanāni, apāyādisamatikkamanupāyo, tīhākārehi kilesappahānaṃ, vītikkamādīnaṃ paṭipakkho, saṃkilesattayavisodhanaṃ, sotāpannādibhāvassa ca kāraṇaṃ pakāsitaṃ hoti."
+    },
+    {
+      "id": "anya-vism-0:44",
+      "verseNumber": 42,
+      "citation": "ANYA-VISM-0 [anya-vism-0:44]",
+      "pali": "Kathaṃ? Ettha hi sīlena adhisīlasikkhā pakāsitā hoti, samādhinā adhicittasikkhā, paññāya adhipaññāsikkhā.",
+      "indo": "Kathaṃ? Ettha hi sīlena adhisīlasikkha pakāsitā hoti, samādhinā adhicittasikkha, paññāya adhipaññasikkha."
+    },
+    {
+      "id": "anya-vism-0:45",
+      "verseNumber": 43,
+      "citation": "ANYA-VISM-0 [anya-vism-0:45]",
+      "pali": "Sīlena ca sāsanassa ādikalyāṇatā pakāsitā hoti. ‘‘Ko cādi kusalānaṃ dhammānaṃ, sīlañca suvisuddha’’nti (saṃ. ni. 5.369) hi vacanato, ‘‘sabbapāpassa akaraṇa’’nti (dī. ni. 2.90) ādivacanato ca sīlaṃ sāsanassa ādi, tañca kalyāṇaṃ, avippaṭisārādiguṇāvahattā. Samādhinā majjhekalyāṇatā pakāsitā hoti. ‘‘Kusalassa upasampadā’’ti (dī. ni. 2.90) ādivacanato hi samādhi sāsanassa majjhe, so ca kalyāṇo, iddhividhādiguṇāvahattā. Paññāya sāsanassa pariyosānakalyāṇatā pakāsitā hoti. ‘‘Sacittapariyodāpanaṃ, etaṃ buddhāna sāsana’’nti (dī. ni. 2.90) hi vacanato, paññuttarato  ca paññā sāsanassa pariyosānaṃ, sā ca kalyāṇaṃ, iṭṭhāniṭṭhesu tādibhāvāvahanato.",
+      "indo": "Sīlena ca sāsanassa ādikalyāṇatā pakāsitā hoti. ''Ko cādi kusalānaṃ dhammānaṃ, sīlañca suvisuddha''nti (saṃ. ni. 5.369) hi vacanato, ''sabbapāpassa akaraṇa''nti (dī. ni. 2.90) ādivacanato ca sīlaṃ sāsanassa ādi, tañca kalyāṇaṃ, avippaṭisārādiguṇāvahattā. Samādhinā majjhekalyāṇatā pakāsitā hoti. ''Kusalassa upasampadā''ti (dī.ni. 2.90) ādivacanato hi samādhi sāsanassa majjhe, so ca kalyāṇo, iddhividhādiguṇāvahattā. Paññāya sāsanassa pariyosānakalyāṇatā pakāsitā hoti. ''Sacittapariyodāpanaṃ, etaṃ buddhāna sāsana''nti (dī. ni. 2.90) hi vacanato, paññuttarato ca paññā sāsanassa pariyosānaṃ, sā ca kalyāṇaṃ, iṭṭhāniṭṭhesu tadibhāvāvahanato."
+    },
+    {
+      "id": "anya-vism-0:46",
+      "verseNumber": 44,
+      "citation": "ANYA-VISM-0 [anya-vism-0:46]",
+      "pali": "‘‘Selo yathā ekaghano, vātena na samīrati;",
+      "indo": "''Selo yathā ekaghano, vātena na samīrati;"
+    },
+    {
+      "id": "anya-vism-0:47",
+      "verseNumber": 45,
+      "citation": "ANYA-VISM-0 [anya-vism-0:47]",
+      "pali": "Evaṃ nindāpasaṃsāsu, na samiñjanti paṇḍitā’’ti. (dha. pa. 81); –",
+      "indo": "Evaṃ nindāpasaṃsāsu, na samiñjanti paṇḍitā’’ti. (dha.pa.81); –"
+    },
+    {
+      "id": "anya-vism-0:48",
+      "verseNumber": 46,
+      "citation": "ANYA-VISM-0 [anya-vism-0:48]",
+      "pali": "Hi vuttaṃ.",
+      "indo": "Hai vuttaṃ."
+    },
+    {
+      "id": "anya-vism-0:49",
+      "verseNumber": 47,
+      "citation": "ANYA-VISM-0 [anya-vism-0:49]",
+      "pali": "Tathā  sīlena tevijjatāya upanissayo pakāsito hoti. Sīlasampattiñhi nissāya tisso vijjā pāpuṇāti, na tato paraṃ. Samādhinā chaḷabhiññatāya upanissayo pakāsito hoti. Samādhisampadañhi nissāya cha abhiññā pāpuṇāti, na tato paraṃ. Paññāya paṭisambhidāpabhedassa upanissayo pakāsito hoti. Paññāsampattiñhi nissāya catasso paṭisambhidā pāpuṇāti, na aññena kāraṇena.",
+      "indo": "Tathā sīlena tevijjatāya upanissayo pakāsito hoti. Sīlasampattiñhi nissāya tisso vijjā pāpuṇāti, na tato paraṃ. Samādhinā chaḷabhiññatāya upanissayo pakāsito hoti. Samādhisampadañhi nissāya cha abhiññā pāpuṇāti, na tato paraṃ. Paññāya paṭisambhidāpabhedassa upanissayo pakāsito hoti. Paññāsampattiñhi nissāya catasso paṭisambhidā pāpuṇāti, na aññena kāraṇena."
+    },
+    {
+      "id": "anya-vism-0:50",
+      "verseNumber": 48,
+      "citation": "ANYA-VISM-0 [anya-vism-0:50]",
+      "pali": "Sīlena ca kāmasukhallikānuyogasaṅkhātassa antassa vajjanaṃ pakāsitaṃ hoti, samādhinā attakilamathānuyogasaṅkhātassa. Paññāya majjhimāya paṭipattiyā sevanaṃ pakāsitaṃ hoti.",
+      "indo": "Sīlena ca kāmasukhallikānuyogasaṅkhātassa antassa vajjanaṃ pakāsitaṃ hoti, samādhinā attakilamathānuyogasaṅkhātassa. Paññāya majjhimāya paṭipattiyā sevanaṃ pakāsitaṃ hoti."
+    },
+    {
+      "id": "anya-vism-0:51",
+      "verseNumber": 49,
+      "citation": "ANYA-VISM-0 [anya-vism-0:51]",
+      "pali": "Tathā sīlena apāyasamatikkamanupāyo pakāsito hoti, samādhinā kāmadhātusamatikkamanupāyo, paññāya sabbabhavasamatikkamanupāyo.",
+      "indo": "Tathā sílena apāyasamatikkamanupāyo pakāsito hoti, samādhīna kāmadhātusamatikkamanupāyo, paññāya sabbabhavasamatikkamanupāyo."
+    },
+    {
+      "id": "anya-vism-0:52",
+      "verseNumber": 50,
+      "citation": "ANYA-VISM-0 [anya-vism-0:52]",
+      "pali": "Sīlena ca tadaṅgappahānavasena kilesappahānaṃ pakāsitaṃ hoti, samādhinā vikkhambhanappahānavasena, paññāya samucchedappahānavasena.",
+      "indo": "Naskah Sīlena ca tadaṅgappahānavasena kilesappahānaṃ pakāsitaṃ hoti, samādhinā vikkhambhanappahānavasena, paññāya samucchedappahānavasena"
+    },
+    {
+      "id": "anya-vism-0:53",
+      "verseNumber": 51,
+      "citation": "ANYA-VISM-0 [anya-vism-0:53]",
+      "pali": "Tathā sīlena kilesānaṃ vītikkamapaṭipakkho pakāsito hoti, samādhinā pariyuṭṭhānapaṭipakkho, paññāya anusayapaṭipakkho.",
+      "indo": "Tathā sīlena kilesānaṃ vītikkamapaṭipakkho pakāsito hoti, samādhinā pariyuṭṭhānapaṭipakkho, paññāya anusayapaṭipakkho."
+    },
+    {
+      "id": "anya-vism-0:54",
+      "verseNumber": 52,
+      "citation": "ANYA-VISM-0 [anya-vism-0:54]",
+      "pali": "Sīlena ca duccaritasaṃkilesavisodhanaṃ pakāsitaṃ hoti, samādhinā taṇhāsaṃkilesavisodhanaṃ, paññāya diṭṭhisaṃkilesavisodhanaṃ.",
+      "indo": "Sīlena ca duccaritasaṃkilesavisodhanaṃ pakāsitaṃ hoti, samādhinā taṇhāsaṃkilesavisodhanaṃ, paññāya diṭṭhisaṃkilesavisodhanaṃ."
+    },
+    {
+      "id": "anya-vism-0:55",
+      "verseNumber": 53,
+      "citation": "ANYA-VISM-0 [anya-vism-0:55]",
+      "pali": "Tathā sīlena sotāpannasakadāgāmibhāvassa kāraṇaṃ pakāsitaṃ hoti, samādhinā anāgāmibhāvassa, paññāya arahattassa. Sotāpanno hi ‘‘sīlesu paripūrakārī’’ti (a. ni. 3.87) vutto, tathā sakadāgāmī. Anāgāmī  pana ‘‘samādhismiṃ paripūrakārī’’ti (a. ni. 3.87). Arahā pana ‘‘paññāya paripūrakārī’’ti (a. ni. 3.87).",
+      "indo": "Tathā sīlena sotāpannasakadāgāmibhāvassa kāraṇaṃ pakāsitaṃ hoti, samādhinā anāgāmibhāvassa, paññāya arahattassa. Sotāpanno hi ''sīlesu paripūrakārī''ti (a.ni. 3.87) vutto, tathā sakadāgāmī. Anāgāmī pana ‘‘samādhismiṃ paripūrakārī’’ti (a.ni. 3.87). Arahā pana ''paññāya paripūrakārī''ti (a.ni.3.87)."
+    },
+    {
+      "id": "anya-vism-0:56",
+      "verseNumber": 54,
+      "citation": "ANYA-VISM-0 [anya-vism-0:56]",
+      "pali": "Evaṃ ettāvatā tisso sikkhā, tividhakalyāṇaṃ sāsanaṃ, tevijjatādīnaṃ upanissayo, antadvayavajjanamajjhimapaṭipattisevanāni, apāyādisamatikkamanupāyo, tīhākārehi kilesappahānaṃ, vītikkamādīnaṃ paṭipakkho, saṃkilesattayavisodhanaṃ, sotāpannādibhāvassa ca kāraṇanti ime nava, aññe ca evarūpā guṇattikā pakāsitā hontīti.",
+      "indo": "Evaṃ ettāvatā tisso sikkhā, tividhakalyāṇaṃ sasanaṃ, tevijjatādīnaṃ upanissayo, antvayavajjanamajjhimapatípattisevanāni, apāydisamatikkamanupāyo, teihākārehi kilesappahānaṃ, víṃsoṃsoṃaṭimādṃāṃadī, vīṃsoṃsoṃaṭimādṃadī Tidak ada jaminan sotāpannādibhāvassa, kecuali ada lubang di gṇattika."
+    }
+  ]
+}

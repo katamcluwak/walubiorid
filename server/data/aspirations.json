@@ -1,0 +1,35 @@
+[
+  {
+    "id": "asp-1",
+    "name": "Upasika Ratna Devi",
+    "phone": "0812-9876-5432",
+    "email": "ratna.devi@gmail.com",
+    "target": "DPP WALUBI Pusat",
+    "category": "Pelayanan Umat & Keagamaan",
+    "message": "Namo Buddhaya. Mohon informasi mengenai panduan pelaksanaan Puja Bakti Waisak bersama dan tata cara pendaftaran relawan medis untuk Bakti Sosial di Candi Borobudur tahun ini. Terima kasih.",
+    "status": "unread",
+    "createdAt": "2026-10-23T09:15:00.000Z"
+  },
+  {
+    "id": "asp-2",
+    "name": "Bpk. Surya Dharma",
+    "phone": "0813-2234-8899",
+    "email": "surya.dharma@yahoo.com",
+    "target": "DPD WALUBI Jawa Tengah",
+    "category": "Bakti Sosial & Bencana",
+    "message": "Selamat pagi pengurus DPD WALUBI Jateng. Kami dari komunitas umat Magelang ingin mengusulkan lokasi baksos pemeriksaan mata dan pembagian sembako untuk warga lansia di wilayah lereng Merapi. Apakah kami bisa berkonsultasi langsung?",
+    "status": "in-progress",
+    "createdAt": "2026-10-22T14:30:00.000Z"
+  },
+  {
+    "id": "asp-3",
+    "name": "Ibu Linda Wijaya",
+    "phone": "0852-7788-1122",
+    "email": "linda.wijaya@outlook.com",
+    "target": "DPD WALUBI Sumatera Utara",
+    "category": "Informasi Vihara & Majelis",
+    "message": "Namo Buddhaya, mohon izin konfirmasi alamat sekretariat dan jadwal pertemuan bulanan pengurus majelis daerah WALUBI Sumut di Medan. Terima kasih atas pelayanannya.",
+    "status": "resolved",
+    "createdAt": "2026-10-21T11:00:00.000Z"
+  }
+]

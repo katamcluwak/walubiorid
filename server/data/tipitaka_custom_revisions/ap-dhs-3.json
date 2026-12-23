@@ -1,0 +1,580 @@
+{
+  "uid": "ap-dhs-3",
+  "titlePali": "3. Nikkhepakaṇḍaṃ",
+  "titleId": "3. Bagian Ringkasan Pengelompokan Fenomena (Nikkhepa) - Abhidhammapiṭaka",
+  "sectionCategory": "Tipiṭaka Pāḷi",
+  "totalSegments": 81,
+  "cachedAt": "2026-11-27T08:51:38.246Z",
+  "isCustomRevision": true,
+  "lastRevisedAt": "2026-11-27T08:51:38.246Z",
+  "lastRevisedBy": "Administrator DPP WALUBI",
+  "segments": [
+    {
+      "id": "ap-dhs-3:1750",
+      "verseNumber": 1,
+      "citation": "AP-DHS-3 [ap-dhs-3:1750]",
+      "pali": "3. Nikkhepakaṇḍaṃ",
+      "indo": "3. Bagian Ringkasan Pengelompokan Fenomena (Nikkhepa)"
+    },
+    {
+      "id": "ap-dhs-3:1751",
+      "verseNumber": 2,
+      "citation": "AP-DHS-3 [ap-dhs-3:1751]",
+      "pali": "Tikanikkhepaṃ",
+      "indo": "Tikanikkhepaṃ"
+    },
+    {
+      "id": "ap-dhs-3:1752",
+      "verseNumber": 3,
+      "citation": "AP-DHS-3 [ap-dhs-3:1752]",
+      "pali": "Katame  dhammā kusalā? Tīṇi kusalamūlāni – alobho, adoso, amoho; taṃsampayutto vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā kusalā.",
+      "indo": "Katame dhamma kusalā? Tīṇi kusalamūlāni – alobho, adoso, amoho; taṃsampayutto vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā kusalā."
+    },
+    {
+      "id": "ap-dhs-3:1753",
+      "verseNumber": 4,
+      "citation": "AP-DHS-3 [ap-dhs-3:1753]",
+      "pali": "Katame dhammā akusalā? Tīṇi akusalamūlāni – lobho, doso, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā akusalā.",
+      "indo": "Katame dhamma akusala? Tīṇi akusalamūlāni – lobho, doso, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā akusalā."
+    },
+    {
+      "id": "ap-dhs-3:1754",
+      "verseNumber": 5,
+      "citation": "AP-DHS-3 [ap-dhs-3:1754]",
+      "pali": "Katame dhammā abyākatā? Kusalākusalānaṃ dhammānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā abyākatā.",
+      "indo": "Katame dhammā abyākata? Kusalākusalānaṃ dhammānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; kamu ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā abyākatā."
+    },
+    {
+      "id": "ap-dhs-3:1755",
+      "verseNumber": 6,
+      "citation": "AP-DHS-3 [ap-dhs-3:1755]",
+      "pali": "Katame dhammā sukhāya vedanāya sampayuttā? Sukhabhūmiyaṃ kāmāvacare, rūpāvacare, apariyāpanne, sukhaṃ vedanaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā sukhāya vedanāya sampayuttā.",
+      "indo": "Katame dhammā sukhāya vedanāya sampayuttā? Sukhabhūmiyaṃ kāmāvacare, rūpāvacare, apariyāpanne, sukhaṃ vedanaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā sukhāya vedanāya sampayuttā."
+    },
+    {
+      "id": "ap-dhs-3:5453",
+      "verseNumber": 7,
+      "citation": "AP-DHS-3 [7]",
+      "pali": "",
+      "indo": ""
+    },
+    {
+      "id": "ap-dhs-3:1756",
+      "verseNumber": 8,
+      "citation": "AP-DHS-3 [ap-dhs-3:1756]",
+      "pali": "Katame dhammā dukkhāya vedanāya sampayuttā? Dukkhabhūmiyaṃ kāmāvacare, dukkhaṃ vedanaṃ  ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā dukkhāya vedanāya sampayuttā.",
+      "indo": "Dharma manakah yang berhubungan dengan perasaan menyakitkan? Di alam penderitaan (dukkha) (dukkha) (dukkha) (dukkha) (dukkha) (dukkha) (dukkha), di alam indrawi, kesampingkan perasaan menderita; kelompok persepsi, kelompok bentukan, dan kelompok kesadaran yang terkait dengannya – fenomena-fenomena ini terkait dengan perasaan penderitaan (dukkha) (dukkha) (dukkha) (dukkha) (dukkha) (dukkha) (dukkha)."
+    },
+    {
+      "id": "ap-dhs-3:1757",
+      "verseNumber": 9,
+      "citation": "AP-DHS-3 [ap-dhs-3:1757]",
+      "pali": "Katame dhammā adukkhamasukhāya vedanāya sampayuttā? Adukkhamasukhabhūmiyaṃ kāmāvacare, rūpāvacare, arūpāvacare, apariyāpanne, adukkhamasukhaṃ vedanaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā adukkhamasukhāya vedanāya sampayuttā.",
+      "indo": "Katame dhammā adukkhamasukhāya vedanāya sampayuttā? Adukkhamasukhabhūmiyaṃ kāmāvacare, rūpāvacare, arūpāvacare, apariyāpanne, adukkhamasukhaṃ vedanaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā adukkhamasukhāya vedanāya sampayuttā."
+    },
+    {
+      "id": "ap-dhs-3:1758",
+      "verseNumber": 10,
+      "citation": "AP-DHS-3 [ap-dhs-3:1758]",
+      "pali": "Katame  dhammā vipākā? Kusalākusalānaṃ dhammānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho – ime dhammā vipākā.",
+      "indo": "Apa akibat dari fenomena? Akibat dari fenomena bermanfaat dan tidak bermanfaat adalah fenomena yang terjadi di alam indria, alam berbentuk, alam tanpa bentuk, dan alam yang tidak termasuk dalam salah satu dari fenomena-fenomena tersebut. Kelompok perasaan… [seperti sebelumnya]… Kelompok kesadaran – ini adalah hasil dari fenomena."
+    },
+    {
+      "id": "ap-dhs-3:1759",
+      "verseNumber": 11,
+      "citation": "AP-DHS-3 [ap-dhs-3:1759]",
+      "pali": "Katame  dhammā vipākadhammadhammā? Kusalākusalā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho – ime dhammā vipākadhammadhammā.",
+      "indo": "Katame dhammā vipākadhammadhammā? Kusalākusalā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho – ime dhammā vipākadhammadhammā."
+    },
+    {
+      "id": "ap-dhs-3:1760",
+      "verseNumber": 12,
+      "citation": "AP-DHS-3 [ap-dhs-3:1760]",
+      "pali": "Katame dhammā nevavipākanavipākadhammadhammā? Ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā nevavipākanavipākadhammadhammā.",
+      "indo": "Katame dhammā nevavipākanavipākadhammadhammā? Kamu ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā, sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā nevavipākanavipākadhammadhammā."
+    },
+    {
+      "id": "ap-dhs-3:1761",
+      "verseNumber": 13,
+      "citation": "AP-DHS-3 [ap-dhs-3:1761]",
+      "pali": "Katame dhammā upādiṇṇupādāniyā? Sāsavā kusalākusalānaṃ dhammānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā; vedanākkhandho…pe… viññāṇakkhandho; yañca rūpaṃ kammassa katattā – ime dhammā upādiṇṇupādāniyā.",
+      "indo": "Apakah Dhamma Upādiṇupādāniya itu? Dalam sasavā kusalakusalanaṁ dhammānaṁ vipākā pada malam Kama, pada malam matahari, pada malam arūpāca; vedanākhandho...pe... viññāṇakkhandho; yañca rūpaṃ kammassa katattā – ime dhamma upādiṇupādāniyā."
+    },
+    {
+      "id": "ap-dhs-3:1762",
+      "verseNumber": 14,
+      "citation": "AP-DHS-3 [ap-dhs-3:1762]",
+      "pali": "Katame dhammā anupādiṇṇupādāniyā? Sāsavā kusalākusalā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā; vedanākkhandho…pe… viññāṇakkhandho; ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā; yañca rūpaṃ na kammassa  katattā – ime dhammā anupādiṇṇupādāniyā.",
+      "indo": "Katame dhammā anupādiṇṇupādāniyā? Sāsavā kusalākusalā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā; vedanākkhandho…pe… viññāṇakkhandho; kamu ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā; yañca rūpaṃ na kammassa katattā – ime dhammā anupādiṇṇupādāniyā."
+    },
+    {
+      "id": "ap-dhs-3:1763",
+      "verseNumber": 15,
+      "citation": "AP-DHS-3 [ap-dhs-3:1763]",
+      "pali": "Katame  dhammā anupādiṇṇaanupādāniyā? Apariyāpannā maggā ca, maggaphalāni ca, asaṅkhatā ca dhātu – ime dhammā anupādiṇṇaanupādāniyā.",
+      "indo": "Katame dhammā anupādiṇṇaanupādāniyā? Apariyāpannā maggā ca, maggaphalani ca, asaṅkhatā ca dhātu – ime dhammā anupādiṇṇaanupādāniyā."
+    },
+    {
+      "id": "ap-dhs-3:1764",
+      "verseNumber": 16,
+      "citation": "AP-DHS-3 [ap-dhs-3:1764]",
+      "pali": "Katame dhammā saṃkiliṭṭhasaṃkilesikā? Tīṇi akusalamūlāni – lobho, doso, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā saṃkiliṭṭhasaṃkilesikā.",
+      "indo": "Katame dhammā saṃkiliṭṭhasaṃkilesikā? Tīṇi akusalamūlāni – keserakahan, dosa, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā saṃkiliṭṭhasaṃkilesikā."
+    },
+    {
+      "id": "ap-dhs-3:1765",
+      "verseNumber": 17,
+      "citation": "AP-DHS-3 [ap-dhs-3:1765]",
+      "pali": "Katame dhammā asaṃkiliṭṭhasaṃkilesikā? Sāsavā kusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā; rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā asaṃkiliṭṭhasaṃkilesikā.",
+      "indo": "Katame dhammā asaṃkiliṭṭhasaṃkilesikā? Sāsavā kusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā; rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā asaṃkiliṭṭhasaṃkilesikā."
+    },
+    {
+      "id": "ap-dhs-3:1766",
+      "verseNumber": 18,
+      "citation": "AP-DHS-3 [ap-dhs-3:1766]",
+      "pali": "Katame dhammā asaṃkiliṭṭhaasaṃkilesikā? Apariyāpannā maggā ca, maggaphalāni ca, asaṅkhatā ca dhātu – ime dhammā asaṃkiliṭṭhaasaṃkilesikā.",
+      "indo": "Katame dhammā asaṃkiliṭṭhaasaṃkilesikā? Apariyāpannā maggā ca, maggaphalani ca, asaṅkhatā ca dhātu – ime dhammā asaṃkiliṭṭhaasaṃkilesikā."
+    },
+    {
+      "id": "ap-dhs-3:1767",
+      "verseNumber": 19,
+      "citation": "AP-DHS-3 [ap-dhs-3:1767]",
+      "pali": "Katame dhammā savitakkasavicārā? Savitakkasavicārabhūmiyaṃ kāmāvacare, rūpāvacare, apariyāpanne, vitakkavicāre ṭhapetvā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā savitakkasavicārā.",
+      "indo": "Katame dalam Dhamma di Savitakkasavicara? Savitakkasavicavicarebhumiyaṁ kamavacare, rūpavacare, apariyapanne, vitakkavicare thapetvā; taṃsampayutto vedanākkhandho...pe... viññāṇakkhandho – ime dhamma savitakkasavicārā."
+    },
+    {
+      "id": "ap-dhs-3:1768",
+      "verseNumber": 20,
+      "citation": "AP-DHS-3 [ap-dhs-3:1768]",
+      "pali": "Katame dhammā avitakkavicāramattā? Avitakkavicāramattabhūmiyaṃ rūpāvacare, apariyāpanne, vicāraṃ ṭhapetvā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā avitakkavicāramattā.",
+      "indo": "Katame dhammā avitakkavicāramattā? Avitakkavicāramattabhūmiyaṃ rūpāvacare, apariyāpanne, vicāraṃ ṭhapetvā; taṃsampayutto vedanākkhandho…pe…viññāṇakkhandho – ime dhammā avitakkavicāramattā."
+    },
+    {
+      "id": "ap-dhs-3:1769",
+      "verseNumber": 21,
+      "citation": "AP-DHS-3 [ap-dhs-3:1769]",
+      "pali": "Katame dhammā avitakkaavicārā? Avitakkaavicārabhūmiyaṃ kāmāvacare, rūpāvacare, arūpāvacare, apariyāpanne; vedanākkhandho…pe… viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā avitakkaavicārā.",
+      "indo": "Katame dhamma avitakkaavicara? Avitakkaavicārabhūmiyaṃ kāmāvacare, rūpāvacare, arūpāvacare, apariyāpanne; vedanākkhandho…pe… viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā avitakkaavicārā."
+    },
+    {
+      "id": "ap-dhs-3:1770",
+      "verseNumber": 22,
+      "citation": "AP-DHS-3 [ap-dhs-3:1770]",
+      "pali": "Katame dhammā pītisahagatā? Pītibhūmiyaṃ kāmāvacare, rūpāvacare, apariyāpanne, pītiṃ ṭhapetvā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā pītisahagatā.",
+      "indo": "Katame dalam dhamma Pitisahagata? Pītibhūmiyaṃ kamavacare, rūpāvacare, apariyapanne, pītim thapetvā; taṃsampayutto vedanākkhandho...pe... viññāṇakkhandho – ime dhamma pītisahagatā."
+    },
+    {
+      "id": "ap-dhs-3:1771",
+      "verseNumber": 23,
+      "citation": "AP-DHS-3 [ap-dhs-3:1771]",
+      "pali": "Katame dhammā sukhasahagatā? Sukhabhūmiyaṃ kāmāvacare, rūpāvacare, apariyāpanne, sukhaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā sukhasahagatā.",
+      "indo": "Katame dhammā sukhasahagata? Sukhabhūmiyaṃ kāmāvacare, rūpāvacare, apariyāpanne, sukhaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā sukhasahagata."
+    },
+    {
+      "id": "ap-dhs-3:1772",
+      "verseNumber": 24,
+      "citation": "AP-DHS-3 [ap-dhs-3:1772]",
+      "pali": "Katame dhammā upekkhāsahagatā? Upekkhābhūmiyaṃ kāmāvacare, rūpāvacare, arūpāvacare, apariyāpanne, upekkhaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā upekkhāsahagatā.",
+      "indo": "Katame dhammā upekkhāsahagatā? Upekkhābhūmiyaṃ kāmāvacare, rūpāvacare, arūpāvacare, apariyāpanne, upekkhaṃ ṭhapetvā; taṃsampayutto saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho – ime dhammā upekkhāsahagatā."
+    },
+    {
+      "id": "ap-dhs-3:1773",
+      "verseNumber": 25,
+      "citation": "AP-DHS-3 [ap-dhs-3:1773]",
+      "pali": "Katame dhammā dassanena pahātabbā? Tīṇi saṃyojanāni – sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso.",
+      "indo": "Katame dhamma dassanena pahātabba? Tīṇi saṃyojanāni – sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso."
+    },
+    {
+      "id": "ap-dhs-3:1774",
+      "verseNumber": 26,
+      "citation": "AP-DHS-3 [ap-dhs-3:1774]",
+      "pali": "Tattha  katamā sakkāyadiṭṭhi? Idha assutavā puthujjano ariyānaṃ adassāvī ariyadhammassa akovido ariyadhamme avinīto sappurisānaṃ adassāvī sappurisadhammassa akovido sappurisadhamme avinīto rūpaṃ attato samanupassati, rūpavantaṃ vā attānaṃ, attani vā rūpaṃ, rūpasmiṃ vā attānaṃ. Vedanaṃ attato samanupassati, vedanāvantaṃ vā attānaṃ, attani vā vedanaṃ, vedanāya vā attānaṃ. Saññaṃ attato samanupassati, saññāvantaṃ vā attānaṃ, attani vā saññaṃ, saññāya  vā attānaṃ. Saṅkhāre attato  samanupassati, saṅkhāravantaṃ vā attānaṃ, attani vā saṅkhāre, saṅkhāresu vā attānaṃ. Viññāṇaṃ attato samanupassati, viññāṇavantaṃ vā attānaṃ, attani vā viññāṇaṃ, viññāṇasmiṃ vā attānaṃ. Yā evarūpā diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ  diṭṭhivipphanditaṃ diṭṭhisaṃyojanaṃ gāho paṭiggāho abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyāsaggāho – ayaṃ vuccati sakkāyadiṭṭhi.",
+      "indo": "Tattha katamā sakkāyadiṭṭhi? Idha assutavā puthujjano ariyānaṃ adassāvī ariyadhammassa akovido ariyadhamme avinīto sappurisānaṃ adassāvī sappurisadhammassa akovido sappurisadhamme avinīto rūpaṃ attato samanupassati, rūpavantaṃ vā attānaṃ, attani dan rūpaṃ, rūpasmiṃ dan attānaṃ. Vedanaṃ attato samanupassati, vedanāvantaṃ vā attānaṃ, attani vā vedanaṃ, vedanāya vā attānaṃ. Saññaṃ attato samanupassati, saññāvantaṃ vā attānaṃ, attani vā saññaṃ, saññāya vā attānaṃ. Saṅkhāre attato samanupassati, saṅkhāravantaṃ vā attānaṃ, attani vā saṅkhāre, saṅkhāresu vā attānaṃ. Viññāṇaṃ attato samanupassati, viññāṇavantaṃ vā attānaṃ, attani vā viññāṇaṃ, viññāṇasmiṃ vā attānaṃ. Yā evarūpā diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ diṭṭhivipphanditaṃ diṭṭhisaṃyojanaṃ gāho paṭiggāho abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyāsaggāho – ayaṃ vuccati sakkāyadiṭṭhi."
+    },
+    {
+      "id": "ap-dhs-3:1775",
+      "verseNumber": 27,
+      "citation": "AP-DHS-3 [ap-dhs-3:1775]",
+      "pali": "Tattha katamā vicikicchā? Satthari kaṅkhati vicikicchati, dhamme kaṅkhati vicikicchati, saṅghe kaṅkhati vicikicchati, sikkhāya kaṅkhati vicikicchati, pubbante kaṅkhati  vicikicchati, aparante kaṅkhati vicikicchati, pubbantāparante kaṅkhati vicikicchati, idappaccayatā paṭiccasamuppannesu dhammesu kaṅkhati vicikicchati. Yā evarūpā kaṅkhā kaṅkhāyanā kaṅkhāyitattaṃ vimati vicikicchā dveḷhakaṃ dvedhāpatho saṃsayo anekaṃsaggāho āsappanā parisappanā apariyogāhanā thambhitattaṃ cittassa manovilekho – ayaṃ vuccati vicikicchā.",
+      "indo": "Tattha katamā vicikicchā? Satthari kaṅkhati vicikicchati, dhamme kaṅkhati vicikicchati, saṅghe kaṅkhati vicikicchati, sikkhāya kaṅkhati vicikicchati, pubbante kaṅkhati vicikicchati, aparante kaṅkhati vicikicchati, pubbantāparante kaṅkhati vicikicchati, idappaccayatā paṭiccasamuppannesu dhammesu kaṅkhati vicikicchati. Yā evarūpā kankhā kankhāyanā kaṅkhāyitattaṃ vimati vicikicchā dveḷhakaṃ dvedhāpatho saṃsayo anekaṃsaggāho āsappanā parisappanā apariyogāhanā thambhitattaṃ cittassa manovilekho – ayaṃ vuccati Vicikicchā."
+    },
+    {
+      "id": "ap-dhs-3:1776",
+      "verseNumber": 28,
+      "citation": "AP-DHS-3 [ap-dhs-3:1776]",
+      "pali": "Tattha katamo sīlabbataparāmāso? Ito bahiddhā samaṇabrāhmaṇānaṃ ‘sīlena suddhi, vatena suddhi, sīlabbatena suddhī’ti yā evarūpā diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ diṭṭhivipphanditaṃ diṭṭhisaṃyojanaṃ gāho paṭiggāho abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyāsaggāho – ayaṃ  vuccati sīlabbataparāmāso.",
+      "indo": "Tattha katamo sīlabbataparāmāso? Ito bahiddhā samaṇabrāhmaṇānaṃ ‘sīlena suddhi, vatena suddhi, sīlabbatena suddhī’ti yā evarūpā diṭṭhi diṭṭhigataṃ diṭṭhigahanaṃ diṭṭhikantāro diṭṭhivisūkāyikaṃ diṭṭhivipphanditaṃ diṭṭhisaṃyojanaṃ gāho paṭiggāho abhiniveso parāmāso kummaggo micchāpatho micchattaṃ titthāyatanaṃ vipariyāsaggāho – ayaṃ vuccati sīlabbataparāmāso."
+    },
+    {
+      "id": "ap-dhs-3:1777",
+      "verseNumber": 29,
+      "citation": "AP-DHS-3 [ap-dhs-3:1777]",
+      "pali": "Imāni  tīṇi saṃyojanāni; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ vacīkammaṃ manokammaṃ – ime dhammā dassanena pahātabbā.",
+      "indo": "Imāni tīṇi saṃyojanāni; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ vacīkammaṃ manokammaṃ – ime dhammā dassanena pahātabbā."
+    },
+    {
+      "id": "ap-dhs-3:1778",
+      "verseNumber": 30,
+      "citation": "AP-DHS-3 [ap-dhs-3:1778]",
+      "pali": "Katame dhammā bhāvanāya pahātabbā? Avaseso lobho, doso, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā bhāvanāya pahātabbā.",
+      "indo": "Apa bedanya? Avaseso lobho, doso, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā bhāvanāya pahātabbā."
+    },
+    {
+      "id": "ap-dhs-3:1779",
+      "verseNumber": 31,
+      "citation": "AP-DHS-3 [ap-dhs-3:1779]",
+      "pali": "Katame dhammā neva dassanena na bhāvanāya pahātabbā? Kusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā neva dassanena na bhāvanāya pahātabbā.",
+      "indo": "Katame dhamma bukan dassanena atas dasar emosi? Dalam Kusalabākata, dhamma terjadi pada malam Kama, pada malam Rupa, pada malam Arūpa, dan pada malam Apariyapanna; vedanākhandho...pe... viññāṇakkhandho; sabbañca rūpaṃ, asankhatā ca dhātu – jika Dhamma tidak diketahui dalam emosi."
+    },
+    {
+      "id": "ap-dhs-3:1780",
+      "verseNumber": 32,
+      "citation": "AP-DHS-3 [ap-dhs-3:1780]",
+      "pali": "Katame dhammā dassanena pahātabbahetukā? Tīṇi saṃyojanāni – sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso.",
+      "indo": "Katame dhamma dassanena pahātabbahetuka? Tīṇi saṃyojanāni – sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso."
+    },
+    {
+      "id": "ap-dhs-3:1781",
+      "verseNumber": 33,
+      "citation": "AP-DHS-3 [ap-dhs-3:1781]",
+      "pali": "Tattha katamā sakkāyadiṭṭhi…pe… ayaṃ vuccati sakkāyadiṭṭhi.",
+      "indo": "Tattha katamā sakkāyadiṭṭhi…pe… ayaṃ vuccati sakkāyadiṭṭhi."
+    },
+    {
+      "id": "ap-dhs-3:1782",
+      "verseNumber": 34,
+      "citation": "AP-DHS-3 [ap-dhs-3:1782]",
+      "pali": "Tattha  katamā vicikicchā…pe… ayaṃ vuccati vicikicchā.",
+      "indo": "Tattha katamā vicikicchā…pe… ayaṃ vuccati vicikicchā."
+    },
+    {
+      "id": "ap-dhs-3:1783",
+      "verseNumber": 35,
+      "citation": "AP-DHS-3 [ap-dhs-3:1783]",
+      "pali": "Tattha katamo sīlabbataparāmāso…pe… ayaṃ vuccati sīlabbataparāmāso.",
+      "indo": "Tattha katamo sīlabbataparamāso...pe... ayaṃ vuccati sīlabbataparamāso."
+    },
+    {
+      "id": "ap-dhs-3:1784",
+      "verseNumber": 36,
+      "citation": "AP-DHS-3 [ap-dhs-3:1784]",
+      "pali": "Imāni tīṇi saṃyojanāni; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā dassanena pahātabbahetukā. Tīṇi saṃyojanāni – sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso  – ime dhammā dassanena pahātabbā. Tadekaṭṭho lobho, doso, moho – ime dhammā dassanena pahātabbahetū. Tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā dassanena pahātabbahetukā.",
+      "indo": "Imāni tīṇi saṃyojanāni; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā dassanena pahātabbahetukā. Tīṇi saṃyojanāni – sakkāyadiṭṭhi, vicikicchā, sīlabbataparāmāso – ime dhammā dassanena pahātabbā. Tadekaṭṭho lobho, doso, moho – ime dhammā dassanena pahātabbahetū. Tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā dassanena pahātabbahetukā."
+    },
+    {
+      "id": "ap-dhs-3:1785",
+      "verseNumber": 37,
+      "citation": "AP-DHS-3 [ap-dhs-3:1785]",
+      "pali": "Katame dhammā bhāvanāya pahātabbahetukā? Avaseso lobho, doso, moho – ime dhammā bhāvanāya pahātabbahetū. Tadekaṭṭhā  ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā bhāvanāya pahātabbahetukā.",
+      "indo": "Katame dhammā bhāvanāya pahātabbahetukā? Avaseso lobho, doso, moho – ime dhammā bhāvanāya pahātabbahetū. Tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā bhāvanāya pahātabbahetukā."
+    },
+    {
+      "id": "ap-dhs-3:1786",
+      "verseNumber": 38,
+      "citation": "AP-DHS-3 [ap-dhs-3:1786]",
+      "pali": "Katame dhammā neva dassanena na bhāvanāya pahātabbahetukā? Te dhamme ṭhapetvā avasesā kusalākusalābyākatā dhammā kāmāvacarā rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā neva dassanena na bhāvanāya pahātabbahetukā.",
+      "indo": "Katame dhamma neva dassanena berdasarkan perasaan? Te Dhamme Thapetva Avasesa Kusalakusalabyakata Dhamma Kamavachara, Rupavachara, Arupavachara, Apariyapanna; vedantic, ilmiah, statistik, fisiologis; sabbañca rūpaṃ, asankhatā ca dhātu – karena Dhamma tidak diketahui melalui emosi."
+    },
+    {
+      "id": "ap-dhs-3:1787",
+      "verseNumber": 39,
+      "citation": "AP-DHS-3 [ap-dhs-3:1787]",
+      "pali": "Katame dhammā ācayagāmino? Sāsavā kusalākusalā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā; vedanākkhandho…pe… viññāṇakkhandho – ime dhammā ācayagāmino.",
+      "indo": "Katame dhamma ācayagāmino? Dalam sasava kusalalakusala dhamma kāmāvacara, rūpāvacara, arūpāvacara; vedanākkhandho…pe… viññāṇakkhandho – ime dhammā ācayagāmino."
+    },
+    {
+      "id": "ap-dhs-3:1788",
+      "verseNumber": 40,
+      "citation": "AP-DHS-3 [ap-dhs-3:1788]",
+      "pali": "Katame dhammā apacayagāmino? Cattāro maggā apariyāpannā – ime dhammā apacayagāmino.",
+      "indo": "Katame dhamma apacayagāmino? Cattāro maggā apariyāpannā – ime dhammā apacayagāmino."
+    },
+    {
+      "id": "ap-dhs-3:1789",
+      "verseNumber": 41,
+      "citation": "AP-DHS-3 [ap-dhs-3:1789]",
+      "pali": "Katame  dhammā neva ācayagāmi na apacayagāmino? Kusalākusalānaṃ dhammānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho; ye ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā neva ācayagāmi na apacayagāmino.",
+      "indo": "Katame dhammā neva ācayagāmi na apacayagāmino? Kusalākusalānaṃ dhammānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho; kamu ca dhammā kiriyā neva kusalā nākusalā na ca kammavipākā; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā neva ācayagāmi na apacayagāmino."
+    },
+    {
+      "id": "ap-dhs-3:1790",
+      "verseNumber": 42,
+      "citation": "AP-DHS-3 [ap-dhs-3:1790]",
+      "pali": "Katame dhammā sekkhā? Cattāro maggā apariyāpannā, heṭṭhimāni ca tīṇi sāmaññaphalāni – ime dhammā sekkhā.",
+      "indo": "Katame dhamma sekkhā? Cattāro maggā apariyāpannā, heṭṭhimāni ca tīṇi sāmaññaphalāni – ime dhammā sekkhā."
+    },
+    {
+      "id": "ap-dhs-3:1791",
+      "verseNumber": 43,
+      "citation": "AP-DHS-3 [ap-dhs-3:1791]",
+      "pali": "Katame  dhammā asekkhā? Upariṭṭhimaṃ  arahattaphalaṃ – ime dhammā asekkhā.",
+      "indo": "Katame dhamma asekkhā? Upariṭṭhimaṃ arahattaphalaṃ – ime dhammā asekkhā."
+    },
+    {
+      "id": "ap-dhs-3:1792",
+      "verseNumber": 44,
+      "citation": "AP-DHS-3 [ap-dhs-3:1792]",
+      "pali": "Katame dhammā nevasekkhanāsekkhā? Te dhamme ṭhapetvā, avasesā kusalākusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā; vedanākkhandho…pe… viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā nevasekkhanāsekkhā.",
+      "indo": "Katame dhamma nevasekkhanāsekkhā? Te dhamme ṭhapetvā, avasesā kusalākusālābyākatā dhamma kāmāvacārā, rūpāvacārā, arūpāvacārā; vedanākkhandho…pe… viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā nevasekkhanāsekkhā."
+    },
+    {
+      "id": "ap-dhs-3:1793",
+      "verseNumber": 45,
+      "citation": "AP-DHS-3 [ap-dhs-3:1793]",
+      "pali": "Katame  dhammā parittā? Sabbeva kāmāvacarā kusalākusalābyākatā dhammā; rūpakkhandho…pe… viññāṇakkhandho – ime dhammā parittā.",
+      "indo": "Katame dhamma parittā? Sabbeva kāmāvacarā kusalākusalābyākatā dhammā; rūpakkhandho…pe… viññāṇakkhandho – ime dhammā parittā."
+    },
+    {
+      "id": "ap-dhs-3:1794",
+      "verseNumber": 46,
+      "citation": "AP-DHS-3 [ap-dhs-3:1794]",
+      "pali": "Katame dhammā mahaggatā? Rūpāvacarā, arūpāvacarā, kusalābyākatā dhammā; vedanākkhandho…pe… viññāṇakkhandho – ime dhammā mahaggatā.",
+      "indo": "Katame dhamma mahaggat? Rūpāvacarā, arūpāvacarā, kusalābyākatā dhammā; vedanākkhandho…pe… viññāṇakkhandho – ime dhammā mahaggatā."
+    },
+    {
+      "id": "ap-dhs-3:1795",
+      "verseNumber": 47,
+      "citation": "AP-DHS-3 [ap-dhs-3:1795]",
+      "pali": "Katame dhammā appamāṇā? Apariyāpannā maggā ca, maggaphalāni ca, asaṅkhatā ca dhātu – ime dhammā appamāṇā.",
+      "indo": "Katame dhammā appamāṇā? Apariyāpannā maggā ca, maggaphalani ca, asaṅkhatā ca dhātu – ime dhammā appamāṇā."
+    },
+    {
+      "id": "ap-dhs-3:1796",
+      "verseNumber": 48,
+      "citation": "AP-DHS-3 [ap-dhs-3:1796]",
+      "pali": "Katame dhammā parittārammaṇā? Paritte dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā parittārammaṇā.",
+      "indo": "Katame dhammā parittārammaṇā? Paritte dhamme ārabbha adalah uppajjanti cittacetasikā dhammā – ime dhammā parittārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1797",
+      "verseNumber": 49,
+      "citation": "AP-DHS-3 [ap-dhs-3:1797]",
+      "pali": "Katame dhammā mahaggatārammaṇā? Mahaggate dhamme ārabbha ye uppajjanti  cittacetasikā dhammā – ime dhammā mahaggatārammaṇā.",
+      "indo": "Katame dhammā mahaggatārammaṇā? Mahaggate dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā mahaggatārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1798",
+      "verseNumber": 50,
+      "citation": "AP-DHS-3 [ap-dhs-3:1798]",
+      "pali": "Katame dhammā appamāṇārammaṇā? Appamāṇe dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā appamāṇārammaṇā.",
+      "indo": "Katame dhammā appamāṇārammaṇā? Appamāṇe dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā appamāṇārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1799",
+      "verseNumber": 51,
+      "citation": "AP-DHS-3 [ap-dhs-3:1799]",
+      "pali": "Katame  dhammā hīnā? Tīṇi akusalamūlāni – lobho, doso, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā hīnā.",
+      "indo": "Katame dhamma hīnā? Tīṇi akusalamūlāni – lobho, doso, moho; tadekaṭṭhā ca kilesā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho; taṃsamuṭṭhānaṃ kāyakammaṃ, vacīkammaṃ, manokammaṃ – ime dhammā hīnā."
+    },
+    {
+      "id": "ap-dhs-3:1800",
+      "verseNumber": 52,
+      "citation": "AP-DHS-3 [ap-dhs-3:1800]",
+      "pali": "Katame dhammā majjhimā? Sāsavā kusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā, rūpakkhandho…pe… viññāṇakkhandho – ime dhammā majjhimā.",
+      "indo": "Katame dhamma majjhima? Sāsava kusalābyākatā dhamma kāmāvacāra, rūpāvacārā, arūpāvacārā, rūpakkhandho…pe… viññāṇakkhandho – ime dhammā majjhimā."
+    },
+    {
+      "id": "ap-dhs-3:1801",
+      "verseNumber": 53,
+      "citation": "AP-DHS-3 [ap-dhs-3:1801]",
+      "pali": "Katame dhammā paṇītā? Apariyāpannā maggā ca, maggaphalāni ca, asaṅkhatā ca dhātu – ime dhammā paṇītā.",
+      "indo": "Katame dhammā paṇītā? Apariyāpannā maggā ca, maggaphalani ca, asaṅkhatā ca dhātu – ime dhammā paṇītā."
+    },
+    {
+      "id": "ap-dhs-3:1802",
+      "verseNumber": 54,
+      "citation": "AP-DHS-3 [ap-dhs-3:1802]",
+      "pali": "Katame  dhammā micchattaniyatā? Pañca kammāni ānantarikāni, yā ca micchādiṭṭhiniyatā – ime dhammā micchattaniyatā.",
+      "indo": "Katame dhammā micchattaniyatā? Pañca kammāni ānantarikāni, yā ca micchādiṭṭhiniyatā – ime dhammā micchattaniyatā."
+    },
+    {
+      "id": "ap-dhs-3:1803",
+      "verseNumber": 55,
+      "citation": "AP-DHS-3 [ap-dhs-3:1803]",
+      "pali": "Katame dhammā sammattaniyatā? Cattāro maggā apariyāpannā – ime dhammā sammattaniyatā.",
+      "indo": "Katame dhammā sammattaniyatā? Cattāro maggā apariyāpannā – ime dhammā sammattaniyatā."
+    },
+    {
+      "id": "ap-dhs-3:1804",
+      "verseNumber": 56,
+      "citation": "AP-DHS-3 [ap-dhs-3:1804]",
+      "pali": "Katame  dhammā aniyatā? Te dhamme ṭhapetvā, avasesā kusalākusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā aniyatā.",
+      "indo": "Katame dhammā aniyatā? Te dhamme ṭhapetvā, avasesā kusalākusalābyākatā dhammā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho; sabbañca rūpaṃ, asaṅkhatā ca dhātu – ime dhammā aniyatā."
+    },
+    {
+      "id": "ap-dhs-3:1805",
+      "verseNumber": 57,
+      "citation": "AP-DHS-3 [ap-dhs-3:1805]",
+      "pali": "Katame dhammā maggārammaṇā? Ariyamaggaṃ ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā maggārammaṇā.",
+      "indo": "Katame dhammā maggārammaṇā? Ariyamaggaṃ ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā maggārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1806",
+      "verseNumber": 58,
+      "citation": "AP-DHS-3 [ap-dhs-3:1806]",
+      "pali": "Katame  dhammā maggahetukā? Ariyamaggasamaṅgissa maggaṅgāni ṭhapetvā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggahetukā. Ariyamaggasamaṅgissa  sammādiṭṭhi maggo ceva hetu ca, sammādiṭṭhiṃ ṭhapetvā, taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggahetukā. Ariyamaggasamaṅgissa alobho, adoso, amoho – ime dhammā maggahetū. Taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggahetukā.",
+      "indo": "Katame dhammā maggahetukā? Ariyamaggasamaṅgissa maggaṅgāni ṭhapetvā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggahetukā. Ariyamaggasamaṅgissa sammādiṭṭhi maggo ceva hetu ca, sammādiṭṭhiṃ ṭhapetvā, taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggahetukā. Ariyamaggasamaṅgissa alobho, adoso, amoho – ime dhammā maggahetū. Taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggahetukā."
+    },
+    {
+      "id": "ap-dhs-3:1807",
+      "verseNumber": 59,
+      "citation": "AP-DHS-3 [ap-dhs-3:1807]",
+      "pali": "Katame dhammā maggādhipatino? Ariyamaggaṃ adhipatiṃ karitvā ye uppajjanti cittacetasikā dhammā – ime dhammā maggādhipatino. Ariyamaggasamaṅgissa vīmaṃsādhipateyyaṃ maggaṃ bhāvayantassa vīmaṃsaṃ ṭhapetvā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggādhipatino.",
+      "indo": "Katame dhammā maggādhipatino? Ariyamaggaṃ adhipatiṃ karitvā ye uppajjanti cittacetasikā dhammā – ime dhammā maggādhipatino. Ariyamaggasamaṅgissa vīmaṃsādhipateyyaṃ maggaṃ bhāvayantassa vīmaṃsaṃ ṭhapetvā; taṃsampayutto vedanākkhandho…pe… viññāṇakkhandho – ime dhammā maggādhipatino."
+    },
+    {
+      "id": "ap-dhs-3:1808",
+      "verseNumber": 60,
+      "citation": "AP-DHS-3 [ap-dhs-3:1808]",
+      "pali": "Katame dhammā uppannā? Ye dhammā jātā bhūtā sañjātā nibbattā abhinibbattā pātubhūtā uppannā samuppannā uṭṭhitā samuṭṭhitā uppannā uppannaṃsena saṅgahitā, rūpaṃ , vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā uppannā.",
+      "indo": "Katame dhamma uppanna? Ye dhammā jātā bhūtā sañjātā nibbattā abhinibbattā pātubhūtā uppannā samuppannā uṭṭhitā samuṭṭhitā uppannā uppannaṃsena saṅgahitā, rūpaṃ , vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā uppannā."
+    },
+    {
+      "id": "ap-dhs-3:1809",
+      "verseNumber": 61,
+      "citation": "AP-DHS-3 [ap-dhs-3:1809]",
+      "pali": "Katame dhammā anuppannā? Ye dhammā ajātā abhūtā asañjātā anibbattā anabhinibbattā apātubhūtā  anuppannā asamuppannā anuṭṭhitā asamuṭṭhitā anuppannā anuppannaṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā anuppannā.",
+      "indo": "Katame dhamma anuppanna? Ye dhammā ajātā abhūtā asañjātā anibbattā anabhinibbattā apātubhūtā anuppannā asamuppannā anuṭṭhitā asammuṭṭhitā anuppannā anuppannaṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā anuppannā."
+    },
+    {
+      "id": "ap-dhs-3:1810",
+      "verseNumber": 62,
+      "citation": "AP-DHS-3 [ap-dhs-3:1810]",
+      "pali": "Katame  dhammā uppādino? Kusalākusalānaṃ dhammānaṃ avipakkavipākānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho; yañca rūpaṃ kammassa katattā uppajjissati – ime dhammā uppādino.",
+      "indo": "Katame dhammā uppādino? Kusalākusalānaṃ dhammānaṃ avipakkavipākānaṃ vipākā kāmāvacarā, rūpāvacarā, arūpāvacarā, apariyāpannā; vedanākkhandho…pe… viññāṇakkhandho; yañca rūpaṃ kammassa katattā uppajjissati – ime dhammā uppādino."
+    },
+    {
+      "id": "ap-dhs-3:1811",
+      "verseNumber": 63,
+      "citation": "AP-DHS-3 [ap-dhs-3:1811]",
+      "pali": "Katame  dhammā atītā? Ye dhammā atītā niruddhā vigatā vipariṇatā atthaṅgatā abbhatthaṅgatā uppajjitvā vigatā atītā atītaṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā atītā.",
+      "indo": "Katame dhamma atītā? Ye dhammā atītā niruddhā vigatā vipariṇatā atthaṅgatā abbhatthaṅgatā uppajjitvā vigatā vigatā atītā atītaṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhamma atītā."
+    },
+    {
+      "id": "ap-dhs-3:1812",
+      "verseNumber": 64,
+      "citation": "AP-DHS-3 [ap-dhs-3:1812]",
+      "pali": "Katame dhammā anāgatā? Ye dhammā ajātā abhūtā asañjātā anibbattā anabhinibbattā  apātubhūtā anuppannā asamuppannā anuṭṭhitā asamuṭṭhitā anāgatā anāgataṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā anāgatā.",
+      "indo": "Katame dhammā anāgatā? Ye dhammā ajātā abhūtā asañjātā anibbattā anabhinibbattā apātubhūtā anuppannā asamuppannā anuṭṭhitā asammuṭṭhitā anāgatā anāgataṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā anāgatā."
+    },
+    {
+      "id": "ap-dhs-3:1813",
+      "verseNumber": 65,
+      "citation": "AP-DHS-3 [ap-dhs-3:1813]",
+      "pali": "Katame dhammā paccuppannā? Ye dhammā jātā bhūtā sañjātā nibbattā abhinibbattā pātubhūtā uppannā samuppannā uṭṭhitā samuṭṭhitā paccuppannā paccuppannaṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā paccuppannā.",
+      "indo": "Katame dhammā paccuppannā? Ye dhammā jātā bhūtā sañjātā nibbattā abhinibbattā pātubhūtā uppannā samuppannā uṭṭhitā samuṭṭhitā paccuppannā paccuppannaṃsena saṅgahitā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā paccuppannā."
+    },
+    {
+      "id": "ap-dhs-3:1814",
+      "verseNumber": 66,
+      "citation": "AP-DHS-3 [ap-dhs-3:1814]",
+      "pali": "Katame dhammā atītārammaṇā? Atīte dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā atītārammaṇā.",
+      "indo": "Katame dhammā atītārammaṇā? Atīte dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā atītārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1815",
+      "verseNumber": 67,
+      "citation": "AP-DHS-3 [ap-dhs-3:1815]",
+      "pali": "Katame dhammā anāgatārammaṇā? Anāgate dhamme ārabbha ye uppajjanti  cittacetasikā dhammā – ime dhammā anāgatārammaṇā.",
+      "indo": "Katame dhammā anāgatārammaṇā? Anāgate dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā anāgatārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1816",
+      "verseNumber": 68,
+      "citation": "AP-DHS-3 [ap-dhs-3:1816]",
+      "pali": "Katame dhammā paccuppannārammaṇā? Paccuppanne dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā paccuppannārammaṇā.",
+      "indo": "Katame dhammā paccuppannārammaṇā? Paccuppanne dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā paccuppannārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1817",
+      "verseNumber": 69,
+      "citation": "AP-DHS-3 [ap-dhs-3:1817]",
+      "pali": "Katame dhammā ajjhattā? Ye dhammā tesaṃ tesaṃ sattānaṃ ajjhattaṃ paccattaṃ niyatā pāṭipuggalikā upādiṇṇā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā ajjhattā.",
+      "indo": "Katame dhammā ajjhattā? Ye dhammā tesaṃ tesaṃ sattānaṃ ajjhattaṃ paccattaṃ niyatā pāṭipuggalikā upādiṇṇā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā ajjhattā."
+    },
+    {
+      "id": "ap-dhs-3:1818",
+      "verseNumber": 70,
+      "citation": "AP-DHS-3 [ap-dhs-3:1818]",
+      "pali": "Katame dhammā bahiddhā? Ye dhammā tesaṃ tesaṃ parasattānaṃ parapuggalānaṃ ajjhattaṃ  paccattaṃ niyatā pāṭipuggalikā upādiṇṇā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā bahiddhā.",
+      "indo": "Katame dhamma bahiddhā? Ye dhammā tesaṃ tesaṃ parasattānaṃ parapuggalānaṃ ajjhattaṃ paccattaṃ niyatā pāṭipuggalikā upādiṇṇā, rūpaṃ, vedanā, saññā, saṅkhārā, viññāṇaṃ – ime dhammā bahiddhā."
+    },
+    {
+      "id": "ap-dhs-3:1819",
+      "verseNumber": 71,
+      "citation": "AP-DHS-3 [ap-dhs-3:1819]",
+      "pali": "Katame dhammā ajjhattabahiddhā? Tadubhayaṃ – ime dhammā ajjhattabahiddhā.",
+      "indo": "Katame dhammā ajjhattabahiddhā? Tadubhayaṃ – ime dhammā ajjhattabahiddhā."
+    },
+    {
+      "id": "ap-dhs-3:1820",
+      "verseNumber": 72,
+      "citation": "AP-DHS-3 [ap-dhs-3:1820]",
+      "pali": "Katame dhammā ajjhattārammaṇā? Ajjhatte dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā ajjhattārammaṇā.",
+      "indo": "Katame dhammā ajjhattārammaṇā? Ajjhatte dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā ajjhattārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1821",
+      "verseNumber": 73,
+      "citation": "AP-DHS-3 [ap-dhs-3:1821]",
+      "pali": "Katame  dhammā bahiddhārammaṇā? Bahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā bahiddhārammaṇā.",
+      "indo": "Katame dhammā bahiddhārammaṇā? Bahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā bahiddhārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1822",
+      "verseNumber": 74,
+      "citation": "AP-DHS-3 [ap-dhs-3:1822]",
+      "pali": "Katame dhammā ajjhattabahiddhārammaṇā? Ajjhattabahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā ajjhattabahiddhārammaṇā.",
+      "indo": "Katame dhammā ajjhattabahiddhārammaṇā? Ajjhattabahiddhā dhamme ārabbha ye uppajjanti cittacetasikā dhammā – ime dhammā ajjhattabahiddhārammaṇā."
+    },
+    {
+      "id": "ap-dhs-3:1823",
+      "verseNumber": 75,
+      "citation": "AP-DHS-3 [ap-dhs-3:1823]",
+      "pali": "Katame dhammā sanidassanasappaṭighā? Rūpāyatanaṃ – ime dhammā sanidassanasappaṭighā.",
+      "indo": "Katame dhammā sanidassanasappaṭighā? Rūpāyatanaṃ – ime dhammā sanidassanasappaṭighā."
+    },
+    {
+      "id": "ap-dhs-3:1824",
+      "verseNumber": 76,
+      "citation": "AP-DHS-3 [ap-dhs-3:1824]",
+      "pali": "Katame dhammā anidassanasappaṭighā? Cakkhāyatanaṃ, sotāyatanaṃ, ghānāyatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ, saddāyatanaṃ, gandhāyatanaṃ, rasāyatanaṃ, phoṭṭhabbāyatanaṃ – ime dhammā anidassanasappaṭighā.",
+      "indo": "Apakah dharma dari anidassanasappaṭighā? Cakkhāyatanaṃ, sotāyatanaṃ, ghānayatanaṃ, jivhāyatanaṃ, kāyāyatanaṃ, saddāyatanaṃ, gandhāyatanaṃ, rasāyatanaṃ, phoṭṭhabbāyatanaṃ – ini adalah dhamma dari anidassanasappatighā."
+    },
+    {
+      "id": "ap-dhs-3:1825",
+      "verseNumber": 77,
+      "citation": "AP-DHS-3 [ap-dhs-3:1825]",
+      "pali": "Katame dhammā anidassanaappaṭighā? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; yañca rūpaṃ anidassanaṃ appaṭighaṃ dhammāyatanapariyāpannaṃ; asaṅkhatā ca dhātu – ime dhammā anidassanaappaṭighā.",
+      "indo": "Katame dhammā anidassanaappaṭighā? Vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; yañca rūpaṃ anidassanaṃ appaṭighaṃ dhammāyatanapariyāpannaṃ; asaṅkhatā ca dhātu – ime dhammā anidassanaappaṭighā."
+    },
+    {
+      "id": "ap-dhs-3:1826",
+      "verseNumber": 78,
+      "citation": "AP-DHS-3 [ap-dhs-3:1826]",
+      "pali": "Tikaṃ.",
+      "indo": "Tikaṃ."
+    },
+    {
+      "id": "ap-dhs-3:1827",
+      "verseNumber": 79,
+      "citation": "AP-DHS-3 [ap-dhs-3:1827]",
+      "pali": "Dukanikkhepaṃ",
+      "indo": "Dukanikkhepaṃ"
+    },
+    {
+      "id": "ap-dhs-3:1828",
+      "verseNumber": 80,
+      "citation": "AP-DHS-3 [ap-dhs-3:1828]",
+      "pali": "Hetugocchakaṃ",
+      "indo": "Hetugocchakaṃ"
+    },
+    {
+      "id": "ap-dhs-3:1829",
+      "verseNumber": 81,
+      "citation": "AP-DHS-3 [ap-dhs-3:1829]",
+      "pali": "Katame dhammā hetū? Tayo kusalahetū, tayo akusalahetū, tayo abyākatahetū, nava kāmāvacarahetū cha rūpāvacarahetū, cha arūpāvacarahetū, cha apariyāpannahetū.",
+      "indo": "Katame dhamma hetū? Tayo kusalahetū, tayo akusalahetū, tayo abyākatahetū, nava kāmāvacarahetū cha rūpāvacarahetū, cha arūpāvacarahetū, cha apariyāpannahetū."
+    }
+  ]
+}

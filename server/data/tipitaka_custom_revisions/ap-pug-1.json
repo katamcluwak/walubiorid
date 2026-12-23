@@ -1,0 +1,573 @@
+{
+  "uid": "ap-pug-1",
+  "titlePali": "Mātikā",
+  "titleId": "Matriks Klasifikasi Ajaran (Mātikā) - Abhidhammapiṭaka",
+  "sectionCategory": "Tipiṭaka Pāḷi",
+  "totalSegments": 80,
+  "cachedAt": "2026-11-27T15:28:11.162Z",
+  "isCustomRevision": true,
+  "lastRevisedAt": "2026-11-27T15:28:11.162Z",
+  "lastRevisedBy": "Administrator DPP WALUBI",
+  "segments": [
+    {
+      "id": "ap-pug-1:3",
+      "verseNumber": 1,
+      "citation": "AP-PUG-1 [ap-pug-1:3]",
+      "pali": "Mātikā",
+      "indo": "Matriks Klasifikasi Ajaran (Mātikā)"
+    },
+    {
+      "id": "ap-pug-1:4",
+      "verseNumber": 2,
+      "citation": "AP-PUG-1 [ap-pug-1:4]",
+      "pali": "1. Ekakauddeso",
+      "indo": "1. Naskah Ekakauddeso"
+    },
+    {
+      "id": "ap-pug-1:5",
+      "verseNumber": 3,
+      "citation": "AP-PUG-1 [ap-pug-1:5]",
+      "pali": "Cha  paññattiyo – khandhapaññatti, āyatanapaññatti, dhātupaññatti, saccapaññatti, indriyapaññatti, puggalapaññattīti.",
+      "indo": "\"Enam jenis konsep penamaan, yaitu konsep penamaan mengenai kelompok-kelompok kehidupan, landasan-landasan indria, unsur-unsur, kebenaran, kemampuan atau indria, serta individu atau pribadi.\""
+    },
+    {
+      "id": "ap-pug-1:6",
+      "verseNumber": 4,
+      "citation": "AP-PUG-1 [ap-pug-1:6]",
+      "pali": "Kittāvatā khandhānaṃ khandhapaññatti? Yāvatā pañcakkhandhā – rūpakkhandho, vedanākkhandho, saññākkhandho, saṅkhārakkhandho, viññāṇakkhandho; ettāvatā khandhānaṃ khandhapaññatti.",
+      "indo": "Sejauh manakah konsep penamaan mengenai kelompok kehidupan (khandhapaññatti)? Sebanyak lima kelompok kehidupan (pañcakkhandha), yaitu: 1. Rūpakkhandha – Kelompok materi (bentuk jasmani). 2. Vedanākkhandha – Kelompok perasaan. 3. Saññākkhandha – Kelompok persepsi. 4. Saṅkhārakkhandha – Kelompok bentukan-bentukan batin. 5. Viññāṇakkhandha – Kelompok kesadaran."
+    },
+    {
+      "id": "ap-pug-1:7",
+      "verseNumber": 5,
+      "citation": "AP-PUG-1 [ap-pug-1:7]",
+      "pali": "Kittāvatā  āyatanānaṃ āyatanapaññatti? Yāvatā dvādasāyatanāni – cakkhāyatanaṃ, rūpāyatanaṃ, sotāyatanaṃ, saddāyatanaṃ, ghānāyatanaṃ, gandhāyatanaṃ, jivhāyatanaṃ, rasāyatanaṃ, kāyāyatanaṃ, phoṭṭhabbāyatanaṃ, manāyatanaṃ, dhammāyatanaṃ; ettāvatā āyatanānaṃ āyatanapaññatti.",
+      "indo": "Sejauh manakah konsep penamaan mengenai landasan indria (āyatanapaññatti)? Sebanyak dua belas landasan indria (dvādasāyatanāni), yaitu: 1. Cakkhāyatanaṃ – Landasan indra penglihatan (mata). 2. Rūpāyatanaṃ – Landasan objek penglihatan (bentuk atau objek visual). 3. Sotāyatanaṃ – Landasan indra pendengaran (telinga). 4. Saddāyatanaṃ – Landasan objek suara. 5. Ghānāyatanaṃ – Landasan indra penciuman (hidung). 6. Gandhāyatanaṃ – Landasan objek penciuman (bau). 7. Jivhāyatanaṃ – Landasan indra pengecap (lidah). 8. Rasāyatanaṃ – Landasan objek pengecap (rasa). 9. Kāyāyatanaṃ – Landasan indra peraba (tubuh). 10. Phoṭṭhabbāyatanaṃ – Landasan objek sentuhan. 11. Manāyatanaṃ – Landasan batin (pikiran). 12. Dhammāyatanaṃ – Landasan objek-objek batin. Dengan demikian, sejauh itulah konsep penamaan mengenai landasan indria (āyatanapaññatti)."
+    },
+    {
+      "id": "ap-pug-1:8",
+      "verseNumber": 6,
+      "citation": "AP-PUG-1 [ap-pug-1:8]",
+      "pali": "Kittāvatā  dhātūnaṃ dhātupaññatti? Yāvatā aṭṭhārasa dhātuyo – cakkhudhātu, rūpadhātu, cakkhuviññāṇadhātu, sotadhātu, saddadhātu, sotaviññāṇadhātu, ghānadhātu, gandhadhātu, ghānaviññāṇadhātu, jivhādhātu, rasadhātu, jivhāviññāṇadhātu, kāyadhātu, phoṭṭhabbadhātu, kāyaviññāṇadhātu, manodhātu, dhammadhātu, manoviññāṇadhātu; ettāvatā dhātūnaṃ dhātupaññatti.",
+      "indo": "Sejauh manakah konsep penamaan mengenai unsur-unsur (dhātupaññatti)? Sebanyak delapan belas unsur (aṭṭhārasa dhātuyo), yaitu: 1. Cakkhudhātu – Unsur mata (indra penglihatan). 2. Rūpadhātu – Unsur bentuk (objek penglihatan). 3. Cakkhuviññāṇadhātu – Unsur kesadaran mata (kesadaran penglihatan). 4. Sotadhātu – Unsur telinga (indra pendengaran). 5. Saddadhātu – Unsur suara (objek pendengaran). 6. Sotaviññāṇadhātu – Unsur kesadaran telinga (kesadaran pendengaran). 7. Ghānadhātu – Unsur hidung (indra penciuman). 8. Gandhadhātu – Unsur bau (objek penciuman). 9. Ghānaviññāṇadhātu – Unsur kesadaran hidung (kesadaran penciuman). 10. Jivhādhātu – Unsur lidah (indra pengecap). 11. Rasadhātu – Unsur rasa (objek pengecap). 12. Jivhāviññāṇadhātu – Unsur kesadaran lidah (kesadaran pengecapan). 13. Kāyadhātu – Unsur tubuh (indra peraba). 14. Phoṭṭhabbadhātu – Unsur objek sentuhan. 15. Kāyaviññāṇadhātu – Unsur kesadaran tubuh (kesadaran sentuhan). 16. Manodhātu – Unsur batin (kesadaran mental). 17. Dhammadhātu – Unsur objek-objek batin. 18. Manoviññāṇadhātu – Unsur kesadaran batin (kesadaran mental). Dengan demikian, sejauh itulah konsep penamaan mengenai unsur-unsur (dhātupaññatti)."
+    },
+    {
+      "id": "ap-pug-1:9",
+      "verseNumber": 7,
+      "citation": "AP-PUG-1 [ap-pug-1:9]",
+      "pali": "Kittāvatā  saccānaṃ saccapaññatti? Yāvatā cattāri saccāni – dukkhasaccaṃ, samudayasaccaṃ, nirodhasaccaṃ, maggasaccaṃ; ettāvatā saccānaṃ saccapaññatti.",
+      "indo": "Sejauh manakah konsep penamaan mengenai kebenaran (saccapaññatti)? Sebanyak empat kebenaran (cattāri saccāni), yaitu: 1. Dukkhasaccaṃ – Kebenaran tentang penderitaan (dukkha) (dukkha) (dukkha). 2. Samudayasaccaṃ – Kebenaran tentang asal mula penderitaan (dukkha) (dukkha) (dukkha). 3. Nirodhasaccaṃ – Kebenaran tentang lenyapnya penderitaan (dukkha) (dukkha) (dukkha). 4. Maggasaccaṃ – Kebenaran tentang jalan menuju lenyapnya penderitaan (dukkha) (dukkha) (dukkha). Dengan demikian, sejauh itulah konsep penamaan mengenai kebenaran (saccapaññatti)."
+    },
+    {
+      "id": "ap-pug-1:10",
+      "verseNumber": 8,
+      "citation": "AP-PUG-1 [ap-pug-1:10]",
+      "pali": "Kittāvatā indriyānaṃ indriyapaññatti? Yāvatā bāvīsatindriyāni – cakkhundriyaṃ, sotindriyaṃ, ghānindriyaṃ, jivhindriyaṃ, kāyindriyaṃ, manindriyaṃ, itthindriyaṃ, purisindriyaṃ, jīvitindriyaṃ, sukhindriyaṃ, dukkhindriyaṃ, somanassindriyaṃ, domanassindriyaṃ, upekkhindriyaṃ, saddhindriyaṃ, vīriyindriyaṃ, satindriyaṃ, samādhindriyaṃ, paññindriyaṃ, anaññātaññassāmītindriyaṃ, aññindriyaṃ, aññātāvindriyaṃ; ettāvatā indriyānaṃ indriyapaññatti.",
+      "indo": "Sejauh manakah konsep penamaan mengenai kemampuan atau indria (indriyapaññatti)? Sebanyak dua puluh dua kemampuan atau indria (bāvīsati indriyāni), yaitu: 1. Cakkhundriyaṃ – Kemampuan indra penglihatan (mata). 2. Sotindriyaṃ – Kemampuan indra pendengaran (telinga). 3. Ghānindriyaṃ – Kemampuan indra penciuman (hidung). 4. Jivhindriyaṃ – Kemampuan indra pengecap (lidah). 5. Kāyindriyaṃ – Kemampuan indra peraba (tubuh). 6. Manindriyaṃ – Kemampuan batin (pikiran). 7. Itthindriyaṃ – Kemampuan kewanitaan. 8. Purisindriyaṃ – Kemampuan kelelakian. 9. Jīvitindriyaṃ – Kemampuan kehidupan. 10. Sukhindriyaṃ – Kemampuan kebahagiaan jasmani. 11. Dukkhindriyaṃ – Kemampuan penderitaan (dukkha) (dukkha) (dukkha) (dukkha) jasmani. 12. Somanassindriyaṃ – Kemampuan kegembiraan batin. 13. Domanassindriyaṃ – Kemampuan kesedihan atau ketidaksenangan batin. 14. Upekkhindriyaṃ – Kemampuan keseimbangan batin (perasaan netral). 15. Saddhindriyaṃ – Kemampuan keyakinan. 16. Vīriyindriyaṃ – Kemampuan usaha atau semangat. 17. Satindriyaṃ – Kemampuan perhatian penuh. 18. Samādhindriyaṃ – Kemampuan konsentrasi. 19. Paññindriyaṃ – Kemampuan kebijaksanaan. 20. Anaññātaññassāmītindriyaṃ – Kemampuan dengan tekad untuk mengetahui apa yang belum diketahui. 21. Aññindriyaṃ – Kemampuan pengetahuan yang lebih lanjut atau pemahaman. 22. Aññātāvindriyaṃ – Kemampuan pengetahuan sempurna atau pemahaman akhir. Dengan demikian, sejauh itulah konsep penamaan mengenai kemampuan atau indria (indriyapaññatti)."
+    },
+    {
+      "id": "ap-pug-1:11",
+      "verseNumber": 9,
+      "citation": "AP-PUG-1 [ap-pug-1:11]",
+      "pali": "Kittāvatā  puggalānaṃ puggalapaññatti?",
+      "indo": "Sejauh manakah konsep penamaan mengenai individu atau pribadi (puggalapaññatti)?"
+    },
+    {
+      "id": "ap-pug-1:12",
+      "verseNumber": 10,
+      "citation": "AP-PUG-1 [ap-pug-1:12]",
+      "pali": "(1) Samayavimutto",
+      "indo": "Naskah (1) Samayavimutto"
+    },
+    {
+      "id": "ap-pug-1:13",
+      "verseNumber": 11,
+      "citation": "AP-PUG-1 [ap-pug-1:13]",
+      "pali": "(2) Asamayavimutto",
+      "indo": "Naskah (2) Asamayavimutto"
+    },
+    {
+      "id": "ap-pug-1:14",
+      "verseNumber": 12,
+      "citation": "AP-PUG-1 [ap-pug-1:14]",
+      "pali": "(3) Kuppadhammo",
+      "indo": "Naskah (3) Kuppadhammo"
+    },
+    {
+      "id": "ap-pug-1:15",
+      "verseNumber": 13,
+      "citation": "AP-PUG-1 [ap-pug-1:15]",
+      "pali": "(4) Akuppadhammo",
+      "indo": "Naskah (4) Akuppadhammo"
+    },
+    {
+      "id": "ap-pug-1:16",
+      "verseNumber": 14,
+      "citation": "AP-PUG-1 [ap-pug-1:16]",
+      "pali": "(5) Parihānadhammo",
+      "indo": "Naskah (5) Parihānadhammo"
+    },
+    {
+      "id": "ap-pug-1:17",
+      "verseNumber": 15,
+      "citation": "AP-PUG-1 [ap-pug-1:17]",
+      "pali": "(6) Aparihānadhammo",
+      "indo": "(6) Aparihanadhammo"
+    },
+    {
+      "id": "ap-pug-1:18",
+      "verseNumber": 16,
+      "citation": "AP-PUG-1 [ap-pug-1:18]",
+      "pali": "(7) Cetanābhabbo",
+      "indo": "(7) Cetanabhabbo"
+    },
+    {
+      "id": "ap-pug-1:19",
+      "verseNumber": 17,
+      "citation": "AP-PUG-1 [ap-pug-1:19]",
+      "pali": "(8) Anurakkhaṇābhabbo",
+      "indo": "Naskah (8) Anurakkhaṇābhabbo"
+    },
+    {
+      "id": "ap-pug-1:20",
+      "verseNumber": 18,
+      "citation": "AP-PUG-1 [ap-pug-1:20]",
+      "pali": "(9) Puthujjano",
+      "indo": "(9)"
+    },
+    {
+      "id": "ap-pug-1:21",
+      "verseNumber": 19,
+      "citation": "AP-PUG-1 [ap-pug-1:21]",
+      "pali": "(10) Gotrabhū",
+      "indo": "(10)"
+    },
+    {
+      "id": "ap-pug-1:22",
+      "verseNumber": 20,
+      "citation": "AP-PUG-1 [ap-pug-1:22]",
+      "pali": "(11) Bhayūparato",
+      "indo": "Naskah (11) Bhayūparato"
+    },
+    {
+      "id": "ap-pug-1:23",
+      "verseNumber": 21,
+      "citation": "AP-PUG-1 [ap-pug-1:23]",
+      "pali": "(12) Abhayūparato",
+      "indo": "Naskah (12) Abhayūparato"
+    },
+    {
+      "id": "ap-pug-1:24",
+      "verseNumber": 22,
+      "citation": "AP-PUG-1 [ap-pug-1:24]",
+      "pali": "(13) Bhabbāgamano",
+      "indo": "Naskah (13) Bhabbāgamano"
+    },
+    {
+      "id": "ap-pug-1:25",
+      "verseNumber": 23,
+      "citation": "AP-PUG-1 [ap-pug-1:25]",
+      "pali": "(14) Abhabbāgamano",
+      "indo": "Naskah (14) Abhabbāgamano"
+    },
+    {
+      "id": "ap-pug-1:26",
+      "verseNumber": 24,
+      "citation": "AP-PUG-1 [ap-pug-1:26]",
+      "pali": "(15) Niyato",
+      "indo": "Naskah (15)"
+    },
+    {
+      "id": "ap-pug-1:27",
+      "verseNumber": 25,
+      "citation": "AP-PUG-1 [ap-pug-1:27]",
+      "pali": "(16) Aniyato",
+      "indo": "Naskah (16)"
+    },
+    {
+      "id": "ap-pug-1:28",
+      "verseNumber": 26,
+      "citation": "AP-PUG-1 [ap-pug-1:28]",
+      "pali": "(17) Paṭipannako",
+      "indo": "(17) Patipannako"
+    },
+    {
+      "id": "ap-pug-1:29",
+      "verseNumber": 27,
+      "citation": "AP-PUG-1 [ap-pug-1:29]",
+      "pali": "(18) Phaleṭhito",
+      "indo": "(18) Phalethito"
+    },
+    {
+      "id": "ap-pug-1:30",
+      "verseNumber": 28,
+      "citation": "AP-PUG-1 [ap-pug-1:30]",
+      "pali": "(19) Samasīsī",
+      "indo": "(19)"
+    },
+    {
+      "id": "ap-pug-1:31",
+      "verseNumber": 29,
+      "citation": "AP-PUG-1 [ap-pug-1:31]",
+      "pali": "(20) Ṭhitakappī",
+      "indo": "Naskah (20) Ṭhitakappī"
+    },
+    {
+      "id": "ap-pug-1:32",
+      "verseNumber": 30,
+      "citation": "AP-PUG-1 [ap-pug-1:32]",
+      "pali": "(21) Ariyo",
+      "indo": "(21)"
+    },
+    {
+      "id": "ap-pug-1:33",
+      "verseNumber": 31,
+      "citation": "AP-PUG-1 [ap-pug-1:33]",
+      "pali": "(22) Anariyo",
+      "indo": "(22)"
+    },
+    {
+      "id": "ap-pug-1:34",
+      "verseNumber": 32,
+      "citation": "AP-PUG-1 [ap-pug-1:34]",
+      "pali": "(23) Sekkho",
+      "indo": "Naskah (23)"
+    },
+    {
+      "id": "ap-pug-1:35",
+      "verseNumber": 33,
+      "citation": "AP-PUG-1 [ap-pug-1:35]",
+      "pali": "(24) Asekkho",
+      "indo": "(24)"
+    },
+    {
+      "id": "ap-pug-1:36",
+      "verseNumber": 34,
+      "citation": "AP-PUG-1 [ap-pug-1:36]",
+      "pali": "(25) Nevasekkhanāsekkho",
+      "indo": "Naskah (25) Nevasekkhanāsekkho"
+    },
+    {
+      "id": "ap-pug-1:37",
+      "verseNumber": 35,
+      "citation": "AP-PUG-1 [ap-pug-1:37]",
+      "pali": "(26) Tevijjo",
+      "indo": "(26)"
+    },
+    {
+      "id": "ap-pug-1:38",
+      "verseNumber": 36,
+      "citation": "AP-PUG-1 [ap-pug-1:38]",
+      "pali": "(27) Chaḷabhiñño",
+      "indo": "Naskah (27) Chaḷabhiñño"
+    },
+    {
+      "id": "ap-pug-1:39",
+      "verseNumber": 37,
+      "citation": "AP-PUG-1 [ap-pug-1:39]",
+      "pali": "(28) Sammāsambuddho",
+      "indo": "Naskah (28) Sammāsambuddho"
+    },
+    {
+      "id": "ap-pug-1:40",
+      "verseNumber": 38,
+      "citation": "AP-PUG-1 [ap-pug-1:40]",
+      "pali": "(29) Paccekasambuddho",
+      "indo": "Naskah (29) Paccekasambuddho"
+    },
+    {
+      "id": "ap-pug-1:41",
+      "verseNumber": 39,
+      "citation": "AP-PUG-1 [ap-pug-1:41]",
+      "pali": "(30) Ubhatobhāgavimutto",
+      "indo": "(30) Ubhatobhagavimutto"
+    },
+    {
+      "id": "ap-pug-1:42",
+      "verseNumber": 40,
+      "citation": "AP-PUG-1 [ap-pug-1:42]",
+      "pali": "(31) Paññāvimutto",
+      "indo": "Naskah (31) Paññāvimutto"
+    },
+    {
+      "id": "ap-pug-1:43",
+      "verseNumber": 41,
+      "citation": "AP-PUG-1 [ap-pug-1:43]",
+      "pali": "(32) Kāyasakkhī",
+      "indo": "Naskah (32) Kāyasakkhī"
+    },
+    {
+      "id": "ap-pug-1:44",
+      "verseNumber": 42,
+      "citation": "AP-PUG-1 [ap-pug-1:44]",
+      "pali": "(33) Diṭṭhippatto",
+      "indo": "Naskah (33) Diṭṭhippatto"
+    },
+    {
+      "id": "ap-pug-1:45",
+      "verseNumber": 43,
+      "citation": "AP-PUG-1 [ap-pug-1:45]",
+      "pali": "(34) Saddhāvimutto",
+      "indo": "Naskah (34) Saddhāvimutto"
+    },
+    {
+      "id": "ap-pug-1:46",
+      "verseNumber": 44,
+      "citation": "AP-PUG-1 [ap-pug-1:46]",
+      "pali": "(35) Dhammānusārī",
+      "indo": "(35)Dhammanusari"
+    },
+    {
+      "id": "ap-pug-1:47",
+      "verseNumber": 45,
+      "citation": "AP-PUG-1 [ap-pug-1:47]",
+      "pali": "(36) Saddhānusārī",
+      "indo": "(36) Dalam Saddhānusārī"
+    },
+    {
+      "id": "ap-pug-1:48",
+      "verseNumber": 46,
+      "citation": "AP-PUG-1 [ap-pug-1:48]",
+      "pali": "(37) Sattakkhattuparamo",
+      "indo": "Naskah (37) Sattakkhattuparamo"
+    },
+    {
+      "id": "ap-pug-1:49",
+      "verseNumber": 47,
+      "citation": "AP-PUG-1 [ap-pug-1:49]",
+      "pali": "(38) Kolaṅkolo",
+      "indo": "Naskah (38) Kolaṅkolo"
+    },
+    {
+      "id": "ap-pug-1:50",
+      "verseNumber": 48,
+      "citation": "AP-PUG-1 [ap-pug-1:50]",
+      "pali": "(39) Ekabījī",
+      "indo": "(39)"
+    },
+    {
+      "id": "ap-pug-1:51",
+      "verseNumber": 49,
+      "citation": "AP-PUG-1 [ap-pug-1:51]",
+      "pali": "(40) Sakadāgāmī",
+      "indo": "(40) Sakadagami"
+    },
+    {
+      "id": "ap-pug-1:52",
+      "verseNumber": 50,
+      "citation": "AP-PUG-1 [ap-pug-1:52]",
+      "pali": "(41) Anāgāmī",
+      "indo": "(41)"
+    },
+    {
+      "id": "ap-pug-1:53",
+      "verseNumber": 51,
+      "citation": "AP-PUG-1 [ap-pug-1:53]",
+      "pali": "(42) Antarāparinibbāyī",
+      "indo": "Naskah (42) Antarāparinibbāyī"
+    },
+    {
+      "id": "ap-pug-1:54",
+      "verseNumber": 52,
+      "citation": "AP-PUG-1 [ap-pug-1:54]",
+      "pali": "(43) Upahaccaparinibbāyī",
+      "indo": "Naskah (43) Upahaccaparinibbāyī"
+    },
+    {
+      "id": "ap-pug-1:55",
+      "verseNumber": 53,
+      "citation": "AP-PUG-1 [ap-pug-1:55]",
+      "pali": "(44) Asaṅkhāraparinibbāyī",
+      "indo": "(44) Asaṅkhāparanibbāyī"
+    },
+    {
+      "id": "ap-pug-1:56",
+      "verseNumber": 54,
+      "citation": "AP-PUG-1 [ap-pug-1:56]",
+      "pali": "(45) Sasaṅkhāraparinibbāyī",
+      "indo": "(45) Sasaṅkhāparanibbāyī"
+    },
+    {
+      "id": "ap-pug-1:57",
+      "verseNumber": 55,
+      "citation": "AP-PUG-1 [ap-pug-1:57]",
+      "pali": "(46) Uddhaṃsotoakaniṭṭhagāmī",
+      "indo": "Naskah (46) Uddhaṃsotoakaniṭṭhagāmī"
+    },
+    {
+      "id": "ap-pug-1:58",
+      "verseNumber": 56,
+      "citation": "AP-PUG-1 [ap-pug-1:58]",
+      "pali": "(47) Sotāpanno",
+      "indo": "Naskah (47) Sotāpanno"
+    },
+    {
+      "id": "ap-pug-1:59",
+      "verseNumber": 57,
+      "citation": "AP-PUG-1 [ap-pug-1:59]",
+      "pali": "(48) Sotāpattiphalasacchikiriyāya paṭipanno",
+      "indo": "(48) Sotāpattiphalasacchikiriyāya patipanno"
+    },
+    {
+      "id": "ap-pug-1:60",
+      "verseNumber": 58,
+      "citation": "AP-PUG-1 [ap-pug-1:60]",
+      "pali": "(49) Sakadāgāmī",
+      "indo": "(49) Sakadagami"
+    },
+    {
+      "id": "ap-pug-1:61",
+      "verseNumber": 59,
+      "citation": "AP-PUG-1 [ap-pug-1:61]",
+      "pali": "(50) Sakadāgāmiphalasacchikiriyāya paṭipanno",
+      "indo": "Naskah (50) Sakadāgāmiphalasacchikiriyāya paṭipanno"
+    },
+    {
+      "id": "ap-pug-1:62",
+      "verseNumber": 60,
+      "citation": "AP-PUG-1 [ap-pug-1:62]",
+      "pali": "(51) Anāgāmī",
+      "indo": "(51)"
+    },
+    {
+      "id": "ap-pug-1:63",
+      "verseNumber": 61,
+      "citation": "AP-PUG-1 [ap-pug-1:63]",
+      "pali": "(52) Anāgāmiphalasacchikiriyāya paṭipanno",
+      "indo": "(52) Anāgāmiphalasacchikiriyāya patipanno"
+    },
+    {
+      "id": "ap-pug-1:64",
+      "verseNumber": 62,
+      "citation": "AP-PUG-1 [ap-pug-1:64]",
+      "pali": "(53) Arahā",
+      "indo": "(53)"
+    },
+    {
+      "id": "ap-pug-1:65",
+      "verseNumber": 63,
+      "citation": "AP-PUG-1 [ap-pug-1:65]",
+      "pali": "(54) Arahattaphalasacchikiriyāya  paṭipanno",
+      "indo": "(54) Arahattaphalasacchikiriyāya patipanno"
+    },
+    {
+      "id": "ap-pug-1:66",
+      "verseNumber": 64,
+      "citation": "AP-PUG-1 [ap-pug-1:66]",
+      "pali": "Ekakaṃ.",
+      "indo": "Naskah Ekakaṃ"
+    },
+    {
+      "id": "ap-pug-1:67",
+      "verseNumber": 65,
+      "citation": "AP-PUG-1 [ap-pug-1:67]",
+      "pali": "2. Dukauddeso",
+      "indo": "2. Naskah Dukauddeso"
+    },
+    {
+      "id": "ap-pug-1:68",
+      "verseNumber": 66,
+      "citation": "AP-PUG-1 [ap-pug-1:68]",
+      "pali": "Dve  puggalā –",
+      "indo": "Dua puggal –"
+    },
+    {
+      "id": "ap-pug-1:69",
+      "verseNumber": 67,
+      "citation": "AP-PUG-1 [ap-pug-1:69]",
+      "pali": "(1) Kodhano ca, upanāhī ca.",
+      "indo": "Naskah (1) Kodhano ca, upanāhī"
+    },
+    {
+      "id": "ap-pug-1:70",
+      "verseNumber": 68,
+      "citation": "AP-PUG-1 [ap-pug-1:70]",
+      "pali": "(2) Makkhī ca, paḷāsī  ca.",
+      "indo": "(2) Makkhī as, paḷāsī as."
+    },
+    {
+      "id": "ap-pug-1:71",
+      "verseNumber": 69,
+      "citation": "AP-PUG-1 [ap-pug-1:71]",
+      "pali": "(3) Issukī ca, maccharī ca.",
+      "indo": "Naskah (3) Issukī ca, maccharī"
+    },
+    {
+      "id": "ap-pug-1:72",
+      "verseNumber": 70,
+      "citation": "AP-PUG-1 [ap-pug-1:72]",
+      "pali": "(4) Saṭho ca, māyāvī ca.",
+      "indo": "(4) Saṭho as, māyāvī as."
+    },
+    {
+      "id": "ap-pug-1:73",
+      "verseNumber": 71,
+      "citation": "AP-PUG-1 [ap-pug-1:73]",
+      "pali": "(5) Ahiriko  ca, anottappī ca.",
+      "indo": "(5) Ahiriko ca, anottappī ca."
+    },
+    {
+      "id": "ap-pug-1:74",
+      "verseNumber": 72,
+      "citation": "AP-PUG-1 [ap-pug-1:74]",
+      "pali": "(6) Dubbaco ca, pāpamitto ca.",
+      "indo": "(6) Dubbaco ca, papamitto ca."
+    },
+    {
+      "id": "ap-pug-1:75",
+      "verseNumber": 73,
+      "citation": "AP-PUG-1 [ap-pug-1:75]",
+      "pali": "(7) Indriyesu  aguttadvāro ca, bhojane amattaññū ca.",
+      "indo": "(7) Indriyesu aguttadvāro ca, bhojane amattaññū ca."
+    },
+    {
+      "id": "ap-pug-1:76",
+      "verseNumber": 74,
+      "citation": "AP-PUG-1 [ap-pug-1:76]",
+      "pali": "(8) Muṭṭhassati ca, asampajāno ca.",
+      "indo": "Naskah (8) Muṭṭhassati ca, asampajāno"
+    },
+    {
+      "id": "ap-pug-1:77",
+      "verseNumber": 75,
+      "citation": "AP-PUG-1 [ap-pug-1:77]",
+      "pali": "(9) Sīlavipanno ca, diṭṭhivipanno ca.",
+      "indo": "Naskah (9) Sīlavipanno ca, diṭṭhivipanno"
+    },
+    {
+      "id": "ap-pug-1:78",
+      "verseNumber": 76,
+      "citation": "AP-PUG-1 [ap-pug-1:78]",
+      "pali": "(10) Ajjhattasaṃyojano  ca, bahiddhāsaṃyojano ca.",
+      "indo": "(10) Ajjhattasaṃyojano ca, bahiddhāsaṃyojano ca."
+    },
+    {
+      "id": "ap-pug-1:79",
+      "verseNumber": 77,
+      "citation": "AP-PUG-1 [ap-pug-1:79]",
+      "pali": "(11) Akkodhano ca, anupanāhī ca.",
+      "indo": "Naskah (11) Akkodhano ca, anupanāhī"
+    },
+    {
+      "id": "ap-pug-1:80",
+      "verseNumber": 78,
+      "citation": "AP-PUG-1 [ap-pug-1:80]",
+      "pali": "(12) Amakkhī ca, apaḷāsī ca.",
+      "indo": "(12) Amakkhī as, apaḷāsī as."
+    },
+    {
+      "id": "ap-pug-1:81",
+      "verseNumber": 79,
+      "citation": "AP-PUG-1 [ap-pug-1:81]",
+      "pali": "(13) Anissukī ca, amaccharī ca.",
+      "indo": "(13) Anissukī as, amaccharī as."
+    },
+    {
+      "id": "ap-pug-1:82",
+      "verseNumber": 80,
+      "citation": "AP-PUG-1 [ap-pug-1:82]",
+      "pali": "(14) Asaṭho ca, amāyāvī ca.",
+      "indo": "Naskah (14) Asaṭho ca, amāyāvī"
+    }
+  ]
+}

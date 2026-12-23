@@ -1,0 +1,160 @@
+{
+  "uid": "dhp-v1",
+  "titlePali": "Vagga 1",
+  "titleId": "Bab 1",
+  "sectionCategory": "Tipiṭaka Pāḷi",
+  "totalSegments": 21,
+  "cachedAt": "2026-11-27T17:26:07.835Z",
+  "isCustomRevision": true,
+  "lastRevisedAt": "2026-11-27T17:26:07.835Z",
+  "lastRevisedBy": "Administrator DPP WALUBI",
+  "segments": [
+    {
+      "id": "dhp1",
+      "verseNumber": 1,
+      "citation": "Dhammapada 1",
+      "pali": "Manopubbaṅgamā dhammā, manoseṭṭhā manomayā; Manasā ce paduṭṭhena, bhāsati vā karoti vā; Tato naṁ dukkhamanveti, cakkaṁva vahato padaṁ.",
+      "indo": "Pikiran adalah cikal bakal semua kondisi mental. Mereka berakar pada pikiran. Mereka terdiri dari pikiran. Jika seseorang berbicara atau bertindak dengan pikiran yang tidak murni, maka penderitaan (dukkha) (dukkha) (dukkha) (dukkha) (dukkha) akan mengikutinya, bagaikan roda kereta mengikuti kaki kuda yang menarik kereta."
+    },
+    {
+      "id": "dhp2",
+      "verseNumber": 2,
+      "citation": "Dhammapada 2",
+      "pali": "Maṭṭhakuṇḍalīvatthu Manopubbaṅgamā dhammā, manoseṭṭhā manomayā; Manasā ce pasannena, bhāsati vā karoti vā; Tato naṁ sukhamanveti, chāyāva anapāyinī.",
+      "indo": "Maṭṭhakuṇḍalīvatthu Dharma didahului oleh pikiran, dipimpin oleh pikiran, dan terbuat dari pikiran. Jika seseorang berbicara atau bertindak dengan pikiran yang murni, kebahagiaan akan mengikuti seseorang seperti bayangan yang tidak pernah hilang."
+    },
+    {
+      "id": "dhp3",
+      "verseNumber": 3,
+      "citation": "Dhammapada 3",
+      "pali": "Tissattheravatthu Akkocchi maṁ avadhi maṁ, ajini maṁ ahāsi me; Ye ca taṁ upanayhanti, veraṁ tesaṁ na sammati.",
+      "indo": "Tissattheravatthu Akkocchi maṁ avadhi maṁ, ajini maṁ ahāsi aku; Kamu caṁ upanayhanti, veraṁ tesaṁ na sammati."
+    },
+    {
+      "id": "dhp-v1:5900",
+      "verseNumber": 4,
+      "citation": "DHP-V1 [4]",
+      "pali": "",
+      "indo": ""
+    },
+    {
+      "id": "dhp4",
+      "verseNumber": 5,
+      "citation": "Dhammapada 4",
+      "pali": "Akkocchi maṁ avadhi maṁ, ajini maṁ ahāsi me; Ye ca taṁ nupanayhanti, veraṁ tesūpasammati.",
+      "indo": "Dia menghinaku, dia memukulku, dia mengalahkanku, dia merampokku; mereka yang menaruh kebencian padanya akan diredakan kebenciannya."
+    },
+    {
+      "id": "dhp5",
+      "verseNumber": 6,
+      "citation": "Dhammapada 5",
+      "pali": "Kāḷayakkhinīvatthu Na hi verena verāni, sammantīdha kudācanaṁ; Averena ca sammanti, esa dhammo sanantano.",
+      "indo": "Karena kebencian tidak pernah bisa diredakan dengan kebencian, namun diredupkan dengan cinta: ini adalah ajaran kuno."
+    },
+    {
+      "id": "dhp6",
+      "verseNumber": 7,
+      "citation": "Dhammapada 6",
+      "pali": "Kosambakavatthu Pare ca na vijānanti, mayamettha yamāmase; Ye ca tattha vijānanti, tato sammanti medhagā.",
+      "indo": "Ketika orang lain tidak memahaminya, marilah kita, yang memahami hal ini, menahan diri dalam hal ini; karena dengan cara inilah konflik-konflik dapat diredakan."
+    },
+    {
+      "id": "dhp7",
+      "verseNumber": 8,
+      "citation": "Dhammapada 7",
+      "pali": "Mahākāḷattheravatthu Subhānupassiṁ viharantaṁ, indriyesu asaṁvutaṁ; Bhojanamhi cāmattaññuṁ, kusītaṁ hīnavīriyaṁ; Taṁ ve pasahati māro, vāto rukkhaṁva dubbalaṁ.",
+      "indo": "Mereka yang merenungkan keindahan, indria-indria mereka tidak terkendali, tidak makan secara wajar, malas, kekurangan tenaga: Māra menghempaskan mereka seperti angin, pada pohon yang lemah."
+    },
+    {
+      "id": "dhp8",
+      "verseNumber": 9,
+      "citation": "Dhammapada 8",
+      "pali": "Asubhānupassiṁ viharantaṁ, Indriyesu susaṁvutaṁ; Bhojanamhi ca mattaññuṁ, Saddhaṁ āraddhavīriyaṁ; Taṁ ve nappasahati māro, Vāto selaṁva pabbataṁ.",
+      "indo": "Mereka yang merenungkan hal-hal buruk, indria-indria mereka terkendali dengan baik, makan secukupnya, setia dan bersemangat: Māra tidak dapat menjatuhkan mereka, seperti angin, gunung berbatu."
+    },
+    {
+      "id": "dhp9",
+      "verseNumber": 10,
+      "citation": "Dhammapada 9",
+      "pali": "Devadattavatthu Anikkasāvo kāsāvaṁ, yo vatthaṁ paridahissati; Apeto damasaccena, na so kāsāvamarahati.",
+      "indo": "Seseorang yang, karena dirinya sendiri tidak terbebas dari noda, akan mengenakan jubah yang diwarnai dengan warna oker, kehilangan pengendalian diri dan kebenaran: mereka tidak layak untuk mengenakan jubah oker."
+    },
+    {
+      "id": "dhp10",
+      "verseNumber": 11,
+      "citation": "Dhammapada 10",
+      "pali": "Yo ca vantakasāvassa, sīlesu susamāhito; Upeto damasaccena, sa ve kāsāvamarahati.",
+      "indo": "Orang yang telah membersihkan semua nodanya, teguh dalam etika, memiliki pengendalian diri dan kebenaran, mereka benar-benar layak mengenakan jubah oker."
+    },
+    {
+      "id": "dhp11",
+      "verseNumber": 12,
+      "citation": "Dhammapada 11",
+      "pali": "Sāriputtattheravatthu Asāre sāramatino, sāre cāsāradassino; Te sāraṁ nādhigacchanti, micchāsaṅkappagocarā.",
+      "indo": "Menganggap hal yang tidak penting itu penting, memandang hal yang penting sebagai hal yang tidak penting; mereka tidak menyadari hal yang penting, karena pikiran yang salah adalah habitatnya."
+    },
+    {
+      "id": "dhp12",
+      "verseNumber": 13,
+      "citation": "Dhammapada 12",
+      "pali": "Sārañca sārato ñatvā, asārañca asārato; Te sāraṁ adhigacchanti, sammāsaṅkappagocarā.",
+      "indo": "Mengetahui yang esensial sebagai esensial, dan yang tak esensial sebagai tak esensial; mereka menyadari hal yang penting, karena pikiran yang benar adalah habitatnya."
+    },
+    {
+      "id": "dhp13",
+      "verseNumber": 14,
+      "citation": "Dhammapada 13",
+      "pali": "Nandattheravatthu Yathā agāraṁ ducchannaṁ, vuṭṭhī samativijjhati; Evaṁ abhāvitaṁ cittaṁ, rāgo samativijjhati.",
+      "indo": "Bagaikan hujan yang merembes ke dalam rumah beratap buruk, nafsu merembes ke dalam pikiran yang belum berkembang."
+    },
+    {
+      "id": "dhp14",
+      "verseNumber": 15,
+      "citation": "Dhammapada 14",
+      "pali": "Yathā agāraṁ suchannaṁ, vuṭṭhī na samativijjhati; Evaṁ subhāvitaṁ cittaṁ, rāgo na samativijjhati.",
+      "indo": "Sama seperti hujan tidak meresap ke dalam rumah beratap bagus, nafsu tidak meresap ke dalam pikiran yang berkembang dengan baik."
+    },
+    {
+      "id": "dhp15",
+      "verseNumber": 16,
+      "citation": "Dhammapada 15",
+      "pali": "Cundasūkarikavatthu Idha socati pecca socati, Pāpakārī ubhayattha socati; So socati so vihaññati, Disvā kammakiliṭṭhamattano.",
+      "indo": "Di sini mereka berduka, di akhirat mereka berduka, seorang pelaku kejahatan berduka di kedua tempat tersebut. Mereka berduka dan resah, melihat perbuatan buruk mereka sendiri."
+    },
+    {
+      "id": "dhp16",
+      "verseNumber": 17,
+      "citation": "Dhammapada 16",
+      "pali": "Dhammikaupāsakavatthu Idha modati pecca modati, Katapuñño ubhayattha modati; So modati so pamodati, Disvā kammavisuddhimattano.",
+      "indo": "Di sini mereka bergembira, di akhirat mereka bergembira, orang yang berbuat baik bergembira di kedua tempat itu. Mereka bersukacita dan merayakan, melihat perbuatan murni mereka sendiri."
+    },
+    {
+      "id": "dhp17",
+      "verseNumber": 18,
+      "citation": "Dhammapada 17",
+      "pali": "Devadattavatthu Idha tappati pecca tappati, Pāpakārī ubhayattha tappati; “Pāpaṁ me katan”ti tappati, Bhiyyo tappati duggatiṁ gato.",
+      "indo": "“Di sini ia bersedih, di kehidupan mendatang pun ia bersedih. Pelaku kejahatan akan bersedih di kedua keadaan. Ia bersedih karena menyadari, ‘Perbuatan buruk telah kulakukan.’ Terlebih lagi, ia akan semakin menderita ketika terlahir di alam sengsara.”"
+    },
+    {
+      "id": "dhp18",
+      "verseNumber": 19,
+      "citation": "Dhammapada 18",
+      "pali": "Sumanadevīvatthu Idha nandati pecca nandati, Katapuñño ubhayattha nandati; “Puññaṁ me katan”ti nandati, Bhiyyo nandati suggatiṁ gato.",
+      "indo": "Di sini mereka bergembira, di akhirat mereka bergembira, orang yang berbuat baik bergembira di kedua tempat itu. Mereka senang memikirkan hal-hal baik yang telah mereka lakukan; ketika pergi ke tempat yang bagus, mereka semakin senang."
+    },
+    {
+      "id": "dhp19",
+      "verseNumber": 20,
+      "citation": "Dhammapada 19",
+      "pali": "Dvesahāyakabhikkhuvatthu Bahumpi ce saṁhita bhāsamāno, Na takkaro hoti naro pamatto; Gopova gāvo gaṇayaṁ paresaṁ, Na bhāgavā sāmaññassa hoti.",
+      "indo": "Betapapun mereka membaca kitab suci, jika orang yang lalai tidak menerapkannya, maka, seperti seorang penggembala sapi yang menghitung ternak orang lain, mereka kehilangan berkah dari kehidupan pertapa."
+    },
+    {
+      "id": "dhp20",
+      "verseNumber": 21,
+      "citation": "Dhammapada 20",
+      "pali": "Appampi ce saṁhita bhāsamāno, Dhammassa hoti anudhammacārī; Rāgañca dosañca pahāya mohaṁ, Sammappajāno suvimuttacitto; Anupādiyāno idha vā huraṁ vā, Sa bhāgavā sāmaññassa hoti. Yamakavaggo paṭhamo.",
+      "indo": "Meskipun mereka hanya sedikit membaca kitab suci, jika mereka hidup sejalan dengan ajaran, setelah melepaskan keserakahan, kebencian, dan khayalan, dengan pemahaman mendalam dan hati yang terbebaskan, tidak melekat pada kehidupan ini atau kehidupan berikutnya, mereka ikut serta dalam berkah kehidupan petapa."
+    }
+  ]
+}

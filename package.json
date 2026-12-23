@@ -1,0 +1,40 @@
+{
+  "name": "walubi-portal",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node server/index.js",
+    "server": "node server/index.js",
+    "prod": "npm run build && node server/index.js",
+    "test": "node --test --test-concurrency=1 \"tests/**/*.test.js\"",
+    "check": "node --check server/index.js && npm test",
+    "graphify": "graphify update .",
+    "graphify:watch": "graphify watch .",
+    "db:dump": "node scripts/generate_sql_dump.js",
+    "backup": "node scripts/backup_walubi.js",
+    "backup:cron": "node scripts/cron_daily_backup.js",
+    "reset-admin-password": "node scripts/reset_admin_password.js"
+  },
+  "dependencies": {
+    "dompurify": "^3.4.17",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^4.2.1",
+    "lucide-react": "^1.16.0",
+    "page-flip": "^2.0.7",
+    "pdfjs-dist": "^6.4.299",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-pageflip": "^2.0.3",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.0"
+  }
+}

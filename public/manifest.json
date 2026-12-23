@@ -1,0 +1,25 @@
+{
+  "name": "Portal Resmi DPP WALUBI",
+  "short_name": "WALUBI",
+  "description": "Wadah Kebersamaan Organisasi Umat Buddha Indonesia - Warta, Direktori 20 DPD, 14 Majelis, Majalah Digital & Waisak",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F9FAFB",
+  "theme_color": "#DC2626",
+  "categories": ["news", "religion", "social"],
+  "icons": [
+    {
+      "src": "/logos/walubi-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/logos/walubi-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
