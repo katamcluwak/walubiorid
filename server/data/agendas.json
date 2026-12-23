@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "day": "28",
+    "month": "OKT",
+    "title": "Sarasehan Sumpah Pemuda Buddhis 2026",
+    "location": "Jakarta Pusat",
+    "venue": "Gedung WALUBI",
+    "description": "Pertemuan akbar pemuda dan mahasiswa Buddhis se-Jabodetabek dalam memperingati Hari Sumpah Pemuda, meneguhkan komitmen kebangsaan dan toleransi.",
+    "time": "09:00 - 15:00 WIB"
+  },
+  {
+    "id": 2,
+    "day": "10",
+    "month": "NOV",
+    "title": "Peringatan Hari Pahlawan & Doa Bersama",
+    "location": "TMP Kalibata",
+    "venue": "Lintas Majelis",
+    "description": "Ziarah tabur bunga dan pembacaan doa kedamaian bangsa bersama para tokoh lintas majelis agama Buddha.",
+    "time": "08:00 - 11:30 WIB"
+  },
+  {
+    "id": 3,
+    "day": "25",
+    "month": "NOV",
+    "title": "Rapat Kerja Nasional (Rakernas) DPP WALUBI",
+    "location": "Hotel Borobudur",
+    "venue": "Pengurus DPD Se-Indonesia",
+    "description": "Evaluasi program kerja tahunan dan pemantapan sinergi pelayanan sosial keagamaan menghadapi tahun 2027.",
+    "time": "08:30 - 17:00 WIB"
+  },
+  {
+    "id": 4,
+    "day": "15",
+    "month": "DES",
+    "title": "Bakti Sosial Kesehatan & Sembako Akhir Tahun",
+    "location": "Jawa Barat",
+    "venue": "Tim Relawan Medis",
+    "description": "Layanan pengobatan umum, pembagian kacamata baca, dan penyaluran 2.500 paket sembako untuk masyarakat prasejahtera.",
+    "time": "07:30 - 14:00 WIB"
+  },
+  {
+    "id": 5,
+    "day": "01",
+    "month": "JAN",
+    "title": "Doa Awal Tahun Kedamaian Nusantara 2027",
+    "location": "Vihara Nasional",
+    "venue": "Siaran Langsung",
+    "description": "Meditasi bersama dan puja bakti penyambutan tahun baru demi kerukunan, ketenteraman, dan kejayaan bangsa Indonesia.",
+    "time": "19:00 - 21:00 WIB"
+  }
+]

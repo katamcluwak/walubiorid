@@ -1,0 +1,32 @@
+{
+  "builtin-buddhistdoor-global": {
+    "isDeleted": true,
+    "isActive": false,
+    "updatedAt": "2026-11-11T14:17:08.995Z"
+  },
+  "builtin-lion-s-roar": {
+    "isDeleted": true,
+    "isActive": false,
+    "updatedAt": "2026-11-11T14:17:08.995Z"
+  },
+  "builtin-tricycle-the-buddhist-review": {
+    "isDeleted": true,
+    "isActive": false,
+    "updatedAt": "2026-11-11T14:17:08.995Z"
+  },
+  "builtin-dhamma-wheel": {
+    "isDeleted": true,
+    "isActive": false,
+    "updatedAt": "2026-11-11T14:17:08.995Z"
+  },
+  "builtin-buddhism-now": {
+    "isDeleted": true,
+    "isActive": false,
+    "updatedAt": "2026-11-11T14:17:08.995Z"
+  },
+  "builtin-plum-village": {
+    "isDeleted": true,
+    "isActive": false,
+    "updatedAt": "2026-11-11T14:17:08.995Z"
+  }
+}

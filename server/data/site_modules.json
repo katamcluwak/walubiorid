@@ -1,0 +1,110 @@
+{
+  "berita": {
+    "id": "berita",
+    "name": "Berita & Warta WALUBI",
+    "category": "Publikasi",
+    "enabled": true,
+    "description": "Modul publikasi warta nasional, DPD, dan majelis agama Buddha se-Indonesia.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "majalah": {
+    "id": "majalah",
+    "name": "Majalah & Tabloid Digital",
+    "category": "Media Digital",
+    "enabled": true,
+    "description": "Pusat bacaan digital dan unduhan edisi Majalah WALUBI berkala.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "bukuWaisak": {
+    "id": "bukuWaisak",
+    "name": "Buku Acara Waisak",
+    "category": "Media Digital",
+    "enabled": true,
+    "description": "Publikasi digital buku panduan, rundown prosesi, dan tata ibadah Waisak Nasional Borobudur.",
+    "updatedAt": "2026-11-10T14:30:00.000Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "dpd": {
+    "id": "dpd",
+    "name": "Direktori DPD WALUBI se-Indonesia",
+    "category": "Organisasi Daerah",
+    "enabled": true,
+    "description": "Peta kepengurusan 34 DPD se-Indonesia beserta informasi sekretariat daerah.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "majelis": {
+    "id": "majelis",
+    "name": "Direktori Majelis Anggota WALUBI",
+    "category": "Kelembagaan",
+    "enabled": true,
+    "description": "Profil, kontak, dan vihara binaan 14 Majelis Agama Buddha anggota WALUBI.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "aspirasi": {
+    "id": "aspirasi",
+    "name": "Layanan Aspirasi & Pertanyaan Umat",
+    "category": "Layanan Umat",
+    "enabled": true,
+    "description": "Kanal komunikasi resmi pengaduan dan aspirasi umat ke pengurus pusat.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "organisasi": {
+    "id": "organisasi",
+    "name": "Struktur Organisasi & AD/ART",
+    "category": "Profil Organisasi",
+    "enabled": true,
+    "description": "Bagan organisasi, jajaran pimpinan, Vidyaka Sabha, dan ketetapan AD/ART.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "waisak": {
+    "id": "waisak",
+    "name": "Waisak Nasional Candi Borobudur",
+    "category": "Hari Suci & Tradisi",
+    "enabled": true,
+    "description": "Portal agenda resmi, ritual prosesi, dan panduan peringatan Tri Suci Waisak.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "baksos": {
+    "id": "baksos",
+    "name": "Bakti Sosial Kemanusiaan",
+    "category": "Kemanusiaan",
+    "enabled": true,
+    "description": "Laporan pengobatan gratis massal, operasi katarak, dan kepedulian sosial.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "agenda": {
+    "id": "agenda",
+    "name": "Agenda & Kalender Kegiatan",
+    "category": "Kalender",
+    "enabled": true,
+    "description": "Jadwal upacara, perayaan, musyawarah, dan agenda kegiatan keagamaan.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "video": {
+    "id": "video",
+    "name": "Galeri Video & Siaran Multimedia",
+    "category": "Multimedia",
+    "enabled": true,
+    "description": "Arsip video ceramah dharma, liputan warta, dan dokumentasi sejarah.",
+    "updatedAt": "2026-11-12T14:35:40.141Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  },
+  "tipitaka": {
+    "id": "tipitaka",
+    "name": "Kitab Suci Tipiṭaka (Pāḷi - Indonesia)",
+    "category": "Kitab Suci & Ajaran",
+    "enabled": true,
+    "description": "Kanon suci Tipiṭaka lengkap 3 Piṭaka (Vinaya, Sutta, Abhidhamma) dwi-bahasa Pāḷi Chaṭṭha Saṅgāyana dan Bahasa Indonesia baku.",
+    "updatedAt": "2026-11-12T14:20:00.000Z",
+    "updatedBy": "Administrator DPP WALUBI"
+  }
+}

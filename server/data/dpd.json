@@ -1,0 +1,170 @@
+[
+  {
+    "province": "Sumatera Utara",
+    "location": "Medan",
+    "address": "Jl. Bambu II No. 88, Medan, Sumatera Utara",
+    "instagram": "@walubi.sumut",
+    "leader": "Brilian Moktar, S.E., M.M.",
+    "status": "Aktif (12 Majelis Anggota)"
+  },
+  {
+    "province": "DKI Jakarta",
+    "location": "Jakarta Pusat",
+    "address": "Gedung BERCA Lt. 2, Jl. Abdul Muis No. 62, Jakarta Pusat 10160",
+    "instagram": "@walubi.dkijakarta",
+    "leader": "Jono Rusli",
+    "status": "Aktif (Sekretariat Pusat & Daerah)"
+  },
+  {
+    "province": "Jawa Barat",
+    "location": "Bandung",
+    "address": "Jl. Kelenteng No. 41, Bandung, Jawa Barat",
+    "instagram": "@walubi.jabar",
+    "leader": "Drs. Hendri Thamrin",
+    "status": "Aktif (Bakti Kesehatan & Pendidikan)"
+  },
+  {
+    "province": "Jawa Tengah",
+    "location": "Semarang",
+    "address": "Jl. Jagalan No. 56, Semarang, Jawa Tengah",
+    "instagram": "@walubi.jateng",
+    "leader": "Tanto Soegito Harsono",
+    "status": "Aktif (Kawasan Candi Borobudur & Mendut)"
+  },
+  {
+    "province": "D.I. Yogyakarta",
+    "location": "Yogyakarta",
+    "address": "Jl. Gandekan Lor No. 34, D.I. Yogyakarta",
+    "instagram": "@walubi.diy",
+    "leader": "Ir. Totok Tejamano",
+    "status": "Aktif (Sentra Kebudayaan & Waisak)"
+  },
+  {
+    "province": "Jawa Timur",
+    "location": "Surabaya",
+    "address": "Jl. Kertajaya Indah Timur No. 12, Surabaya, Jawa Timur",
+    "instagram": "@walubi.jatim",
+    "leader": "Gatot Seger Santoso",
+    "status": "Aktif (Jawa Timur & Madura)"
+  },
+  {
+    "province": "Banten",
+    "location": "Tangerang",
+    "address": "Jl. Kisamaun No. 78, Kota Tangerang, Banten",
+    "instagram": "@walubi.banten",
+    "leader": "Sujanto",
+    "status": "Aktif (Pelayanan Umat Banten)"
+  },
+  {
+    "province": "Sumatera Selatan",
+    "location": "Palembang",
+    "address": "Jl. Mayor Ruslan No. 18, Palembang, Sumatera Selatan",
+    "instagram": "@walubi.sumsel",
+    "leader": "Kemas Suryadi",
+    "status": "Aktif (Lintas Tokoh Agama)"
+  },
+  {
+    "province": "Riau",
+    "location": "Pekanbaru",
+    "address": "Jl. Kuantan Regency No. 15, Pekanbaru, Riau",
+    "instagram": "@walubi.riau",
+    "leader": "Kenedy",
+    "status": "Aktif (Bina Umat Riau)"
+  },
+  {
+    "province": "Kepulauan Riau",
+    "location": "Batam",
+    "address": "Komp. Nagoya Hill Blok G No. 10, Lubuk Baja, Batam, Kepri",
+    "instagram": "@walubi.kepri",
+    "leader": "Hengky Suryawan",
+    "status": "Aktif (Bina Umat Kepulauan)"
+  },
+  {
+    "province": "Lampung",
+    "location": "Bandar Lampung",
+    "address": "Jl. Ikan Kakap No. 22, Teluk Betung, Bandar Lampung",
+    "instagram": "@walubi.lampung",
+    "leader": "Suwito",
+    "status": "Aktif (Sosial & Dharma)"
+  },
+  {
+    "province": "Bali",
+    "location": "Denpasar",
+    "address": "Jl. Gunung Agung No. 102, Denpasar, Bali",
+    "instagram": "@walubi.bali",
+    "leader": "Made Suryawan",
+    "status": "Aktif (Kerukunan Kearifan Lokal)"
+  },
+  {
+    "province": "Kalimantan Barat",
+    "location": "Pontianak",
+    "address": "Jl. Gajah Mada No. 145, Pontianak, Kalimantan Barat",
+    "instagram": "@walubi.kalbar",
+    "leader": "Susanto Muliawan",
+    "status": "Aktif (Kalbar & Pedalaman)"
+  },
+  {
+    "province": "Kalimantan Timur",
+    "location": "Samarinda & IKN",
+    "address": "Jl. Mulawarman No. 55, Samarinda, Kalimantan Timur",
+    "instagram": "@walubi.kaltim",
+    "leader": "Pandita Pandu Wijaya",
+    "status": "Aktif (Kawasan IKN & Sekitarnya)"
+  },
+  {
+    "province": "Sumatera Barat",
+    "location": "Padang",
+    "address": "Jl. Niaga No. 42, Pondok, Padang Selatan, Sumatera Barat",
+    "instagram": "@walubi.sumbar",
+    "leader": "Drs. Iwan Setiawan",
+    "status": "Aktif (Ranah Minang & Pesisir)"
+  },
+  {
+    "province": "Jambi",
+    "location": "Jambi",
+    "address": "Jl. Gatot Subroto No. 36, Pasar Jambi, Kota Jambi",
+    "instagram": "@walubi.jambi",
+    "leader": "Robin Hartanto",
+    "status": "Aktif (Kawasan Candi Muaro Jambi)"
+  },
+  {
+    "province": "Bangka Belitung",
+    "location": "Pangkalpinang",
+    "address": "Jl. Sudirman No. 80, Gabek, Pangkalpinang, Bangka Belitung",
+    "instagram": "@walubi.babel",
+    "leader": "Kwan Siang Lie",
+    "status": "Aktif (Bina Umat Kepulauan Timah)"
+  },
+  {
+    "province": "Kalimantan Selatan",
+    "location": "Banjarmasin",
+    "address": "Jl. Veteran No. 112, Sungai Bilu, Banjarmasin Timur, Kalsel",
+    "instagram": "@walubi.kalsel",
+    "leader": "Dr. Gunawan Santoso",
+    "status": "Aktif (Bina Umat Kalsel)"
+  },
+  {
+    "province": "Sulawesi Utara",
+    "location": "Manado",
+    "address": "Jl. Sam Ratulangi No. 168, Wenang, Kota Manado, Sulawesi Utara",
+    "instagram": "@walubi.sulut",
+    "leader": "Hendra Kusuma",
+    "status": "Aktif (Sulut & Nusa Utara)"
+  },
+  {
+    "province": "Sulawesi Selatan",
+    "location": "Makassar",
+    "address": "Jl. Sulawesi No. 89, Makassar, Sulawesi Selatan",
+    "instagram": "@walubi.sulsel",
+    "leader": "Henry Sumitro",
+    "status": "Aktif (Sulawesi & Indonesia Timur)"
+  },
+  {
+    "province": "Papua Barat Daya",
+    "location": "Kota Sorong",
+    "address": "Jl. Jenderal Sudirman No. 88, Kota Sorong, Papua Barat Daya 98411",
+    "instagram": "@walubi.papuabaratdaya",
+    "leader": "Suriyanto Wijaya, S.E.",
+    "status": "Aktif (Papua Barat Daya & Raja Ampat)"
+  }
+]

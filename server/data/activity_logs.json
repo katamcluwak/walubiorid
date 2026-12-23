@@ -1,0 +1,2771 @@
+[
+  {
+    "id": 1794495913458,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "REVISE_TIPITAKA_SECTION",
+    "entity_type": "TIPITAKA",
+    "entity_id": "ap-dhs-1",
+    "details": "Merevisi naskah & terjemahan bab \"1. Cittuppādakaṇḍaṃ\" (ap-dhs-1) sebanyak 84 bait",
+    "created_at": "2026-11-12T15:05:13.458Z"
+  },
+  {
+    "id": 1794495792376,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "REVISE_TIPITAKA_SECTION",
+    "entity_type": "TIPITAKA",
+    "entity_id": "ap-dhs-1",
+    "details": "Merevisi naskah & terjemahan bab \"1. Cittuppādakaṇḍaṃ\" (ap-dhs-1) sebanyak 84 bait",
+    "created_at": "2026-11-12T15:03:12.376Z"
+  },
+  {
+    "id": 1794495082752,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794410817959-6hk9m",
+    "details": "Berita dihapus dari daftar terbit",
+    "created_at": "2026-11-12T14:51:22.752Z"
+  },
+  {
+    "id": 1794494140156,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-12T14:35:40.156Z"
+  },
+  {
+    "id": 1794494140149,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-12T14:35:40.149Z"
+  },
+  {
+    "id": 1794494138679,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-12T14:35:38.679Z"
+  },
+  {
+    "id": 1794493706075,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_TIPITAKA_SETTINGS",
+    "entity_type": "TIPITAKA",
+    "entity_id": "settings",
+    "details": "Memperbarui pengaturan modul Kitab Suci Tipitaka",
+    "created_at": "2026-11-12T14:28:26.075Z"
+  },
+  {
+    "id": 1794493696727,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_TIPITAKA_SETTINGS",
+    "entity_type": "TIPITAKA",
+    "entity_id": "settings",
+    "details": "Memperbarui pengaturan modul Kitab Suci Tipitaka",
+    "created_at": "2026-11-12T14:28:16.727Z"
+  },
+  {
+    "id": 1794492868223,
+    "user_id": 1,
+    "username": "Admin Manual",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-12T14:14:28.223Z"
+  },
+  {
+    "id": 1794471229927,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_TIPITAKA_SETTINGS",
+    "entity_type": "TIPITAKA",
+    "entity_id": "settings",
+    "details": "Memperbarui pengaturan modul Kitab Suci Tipitaka",
+    "created_at": "2026-11-12T08:13:49.927Z"
+  },
+  {
+    "id": 1794471211201,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-12T08:13:31.201Z"
+  },
+  {
+    "id": 1794468784257,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_TIPITAKA_SETTINGS",
+    "entity_type": "TIPITAKA",
+    "entity_id": "settings",
+    "details": "Memperbarui pengaturan modul Kitab Suci Tipitaka",
+    "created_at": "2026-11-12T07:33:04.257Z"
+  },
+  {
+    "id": 1794468635801,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:30:35.801Z"
+  },
+  {
+    "id": 1794468635797,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:30:35.797Z"
+  },
+  {
+    "id": 1794468506871,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:28:26.871Z"
+  },
+  {
+    "id": 1794468506867,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:28:26.867Z"
+  },
+  {
+    "id": 1794468433313,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-12T07:27:13.313Z"
+  },
+  {
+    "id": 1794468386416,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:26:26.416Z"
+  },
+  {
+    "id": 1794468386414,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:26:26.414Z"
+  },
+  {
+    "id": 1794468371275,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:26:11.275Z"
+  },
+  {
+    "id": 1794468371272,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T07:26:11.272Z"
+  },
+  {
+    "id": 1794468371259,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794468371255_warta_walubi_xxvi-oktober_2026.webp",
+    "details": "Upload berkas general: WARTA WALUBI XXVI-OKTOBER 2026.webp (173 KB, driver: local)",
+    "created_at": "2026-11-12T07:26:11.259Z"
+  },
+  {
+    "id": 1794464380338,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-12T06:19:40.338Z"
+  },
+  {
+    "id": 1794459654498,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_WAISAK_BOOK",
+    "entity_type": "WAISAK_BOOK",
+    "entity_id": "waisak-2026-2570be",
+    "details": "Memperbarui buku acara Waisak: Buku Acara & Panduan Tri Suci Waisak Nasional 2570 BE / 2026",
+    "created_at": "2026-11-12T05:00:54.498Z"
+  },
+  {
+    "id": 1794459654484,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794459654479_cover_buku_acara_panduan_tri_suci_1794459654393.webp",
+    "details": "Upload berkas general: cover_buku_acara___panduan_tri_suci__1794459654393.webp (127 KB, driver: local)",
+    "created_at": "2026-11-12T05:00:54.484Z"
+  },
+  {
+    "id": 1794457088935,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794456898370-s593s",
+    "details": "Artikel diterbitkan: Dhp 91 From… Arahantavagga: The Perfected Ones",
+    "created_at": "2026-11-12T04:18:08.935Z"
+  },
+  {
+    "id": 1794456898806,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-12T04:14:58.806Z"
+  },
+  {
+    "id": 1794456893468,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-12T04:14:53.468Z"
+  },
+  {
+    "id": 1794455194185,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T03:46:34.185Z"
+  },
+  {
+    "id": 1794455194179,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-12T03:46:34.179Z"
+  },
+  {
+    "id": 1794455194164,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794455194162_whatsapp_image_2026-11-02_at_10.47.01.webp",
+    "details": "Upload berkas general: WhatsApp Image 2026-11-02 at 10.47.01.webp (129 KB, driver: local)",
+    "created_at": "2026-11-12T03:46:34.164Z"
+  },
+  {
+    "id": 1794411005211,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794410817959-6hk9m",
+    "details": "Artikel diterbitkan: MN 15 From… Anumānasutta: Measuring Up",
+    "created_at": "2026-11-11T15:30:05.211Z"
+  },
+  {
+    "id": 1794410997986,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794410819411-zofjf",
+    "details": "Artikel diterbitkan: Daily Words of the Sang Buddha for November 11, 2026",
+    "created_at": "2026-11-11T15:29:57.986Z"
+  },
+  {
+    "id": 1794410856850,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794410818962-034eg",
+    "details": "Artikel diterbitkan: MN 39 From… Mahāassapurasutta: The Longer Discourse at Assapura",
+    "created_at": "2026-11-11T15:27:36.850Z"
+  },
+  {
+    "id": 1794410843295,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794410818451-9gpz3",
+    "details": "Artikel diterbitkan: Dhp 49 From… Puppha Vagga: Flowers",
+    "created_at": "2026-11-11T15:27:23.295Z"
+  },
+  {
+    "id": 1794410833882,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794410817462-cvpk5",
+    "details": "Artikel diterbitkan: DN 13 From… Tevijjasutta: Experts in the Three Vedas",
+    "created_at": "2026-11-11T15:27:13.882Z"
+  },
+  {
+    "id": 1794410819818,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "5 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-11T15:26:59.818Z"
+  },
+  {
+    "id": 1794410810933,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1794410810932",
+    "details": "Sumber RSS ditambahkan: Pariyati",
+    "created_at": "2026-11-11T15:26:50.933Z"
+  },
+  {
+    "id": 1794410772758,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1794410772757",
+    "details": "Sumber RSS ditambahkan: Daily Sutta Reading",
+    "created_at": "2026-11-11T15:26:12.758Z"
+  },
+  {
+    "id": 1794410635145,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1794407403607",
+    "details": "Sumber RSS kustom dihapus: Bulletin of the International Institute for Buddhist Studies",
+    "created_at": "2026-11-11T15:23:55.145Z"
+  },
+  {
+    "id": 1794410398662,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_WAISAK_BOOK",
+    "entity_type": "WAISAK_BOOK",
+    "entity_id": "waisak-2026-2570be",
+    "details": "Memperbarui buku acara Waisak: Buku Acara & Panduan Tri Suci Waisak Nasional 2570 BE / 2026",
+    "created_at": "2026-11-11T15:19:58.662Z"
+  },
+  {
+    "id": 1794410050455,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:14:10.455Z"
+  },
+  {
+    "id": 1794410050450,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:14:10.450Z"
+  },
+  {
+    "id": 1794410050432,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794410050429_sulut01.webp",
+    "details": "Upload berkas general: sulut01.webp (370 KB, driver: local)",
+    "created_at": "2026-11-11T15:14:10.432Z"
+  },
+  {
+    "id": 1794410008621,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-11T15:13:28.621Z"
+  },
+  {
+    "id": 1794409988006,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:13:08.006Z"
+  },
+  {
+    "id": 1794409979798,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:59.798Z"
+  },
+  {
+    "id": 1794409979795,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:59.795Z"
+  },
+  {
+    "id": 1794409979779,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794409979778_whatsapp_image_2026-11-02_at_08.28.27.webp",
+    "details": "Upload berkas general: WhatsApp Image 2026-11-02 at 08.28.27.webp (116 KB, driver: local)",
+    "created_at": "2026-11-11T15:12:59.779Z"
+  },
+  {
+    "id": 1794409967057,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:47.057Z"
+  },
+  {
+    "id": 1794409967056,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:47.056Z"
+  },
+  {
+    "id": 1794409967038,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794409967036_harmoni_kebinekaan_dalam_doa_bersama.webp",
+    "details": "Upload berkas general: Harmoni Kebinekaan dalam Doa Bersama.webp (153 KB, driver: local)",
+    "created_at": "2026-11-11T15:12:47.038Z"
+  },
+  {
+    "id": 1794409953314,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:33.314Z"
+  },
+  {
+    "id": 1794409953310,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:33.310Z"
+  },
+  {
+    "id": 1794409953295,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794409953294_whatsapp_image_2026-11-02_at_10.47.01.webp",
+    "details": "Upload berkas general: WhatsApp Image 2026-11-02 at 10.47.01.webp (129 KB, driver: local)",
+    "created_at": "2026-11-11T15:12:33.295Z"
+  },
+  {
+    "id": 1794409940965,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:20.965Z"
+  },
+  {
+    "id": 1794409940253,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:20.253Z"
+  },
+  {
+    "id": 1794409937279,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:17.279Z"
+  },
+  {
+    "id": 1794409930217,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:12:10.217Z"
+  },
+  {
+    "id": 1794409918353,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:11:58.353Z"
+  },
+  {
+    "id": 1794409284771,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T15:01:24.771Z"
+  },
+  {
+    "id": 1794409197723,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T14:59:57.723Z"
+  },
+  {
+    "id": 1794409152897,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T14:59:12.897Z"
+  },
+  {
+    "id": 1794409149129,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T14:59:09.129Z"
+  },
+  {
+    "id": 1794409149112,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794409149110_whatsapp_image_2026-11-02_at_10.47.01.webp",
+    "details": "Upload berkas general: WhatsApp Image 2026-11-02 at 10.47.01.webp (129 KB, driver: local)",
+    "created_at": "2026-11-11T14:59:09.112Z"
+  },
+  {
+    "id": 1794409011894,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T14:56:51.894Z"
+  },
+  {
+    "id": 1794408670803,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T14:51:10.803Z"
+  },
+  {
+    "id": 1794408648266,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T14:50:48.266Z"
+  },
+  {
+    "id": 1794408647271,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_FRONTPAGE",
+    "entity_type": "SETTINGS",
+    "entity_id": "FRONTPAGE",
+    "details": "Memperbarui tampilan beranda",
+    "created_at": "2026-11-11T14:50:47.271Z"
+  },
+  {
+    "id": 1794408495652,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-11T14:48:15.652Z"
+  },
+  {
+    "id": 1794408492238,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-11T14:48:12.238Z"
+  },
+  {
+    "id": 1794408408317,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-11T14:46:48.317Z"
+  },
+  {
+    "id": 1794408383085,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-11T14:46:23.085Z"
+  },
+  {
+    "id": 1794408300178,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-11T14:45:00.178Z"
+  },
+  {
+    "id": 1794407403607,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1794407403607",
+    "details": "Sumber RSS ditambahkan: Bulletin of the International Institute for Buddhist Studies",
+    "created_at": "2026-11-11T14:30:03.607Z"
+  },
+  {
+    "id": 1794406629006,
+    "user_id": 1,
+    "username": "admin",
+    "action": "PURGE_RSS_ALL",
+    "entity_type": "SETTINGS",
+    "entity_id": "GLOBAL",
+    "details": "Menghapus seluruh sumber RSS dan 0 artikel terkait.",
+    "created_at": "2026-11-11T14:17:09.006Z"
+  },
+  {
+    "id": 1794406595517,
+    "user_id": 1,
+    "username": "admin",
+    "action": "BULK_DELETE_ARTICLES",
+    "entity_type": "ARTICLE",
+    "entity_id": "MULTIPLE",
+    "details": "Menghapus simultan 18 berita",
+    "created_at": "2026-11-11T14:16:35.517Z"
+  },
+  {
+    "id": 1794406518502,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793209656450-jzg5a",
+    "details": "Berita dihapus dari daftar terbit",
+    "created_at": "2026-11-11T14:15:18.502Z"
+  },
+  {
+    "id": 1794406460361,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-plum-village",
+    "details": "Sumber RSS bawaan dihapus: Plum Village",
+    "created_at": "2026-11-11T14:14:20.361Z"
+  },
+  {
+    "id": 1794406256465,
+    "user_id": 1,
+    "username": "admin",
+    "action": "BULK_DELETE_ARTICLES",
+    "entity_type": "ARTICLE",
+    "entity_id": "MULTIPLE",
+    "details": "Menghapus simultan 20 berita",
+    "created_at": "2026-11-11T14:10:56.465Z"
+  },
+  {
+    "id": 1794406174879,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794373575596-u82ce",
+    "details": "Berita dihapus dari daftar terbit",
+    "created_at": "2026-11-11T14:09:34.879Z"
+  },
+  {
+    "id": 1794406147176,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-dhamma-wheel",
+    "details": "Sumber RSS bawaan dihapus: Dhamma Wheel",
+    "created_at": "2026-11-11T14:09:07.176Z"
+  },
+  {
+    "id": 1794406136842,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-tricycle-the-buddhist-review",
+    "details": "Sumber RSS bawaan dihapus: Tricycle: The Buddhist Review",
+    "created_at": "2026-11-11T14:08:56.842Z"
+  },
+  {
+    "id": 1794406127260,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-lion-s-roar",
+    "details": "Sumber RSS bawaan dihapus: Lion's Roar",
+    "created_at": "2026-11-11T14:08:47.260Z"
+  },
+  {
+    "id": 1794406085625,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-11T14:08:05.625Z"
+  },
+  {
+    "id": 1794406005274,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793896223442",
+    "details": "Sumber RSS kustom dihapus: dharma-records.buddhasasana.net",
+    "created_at": "2026-11-11T14:06:45.274Z"
+  },
+  {
+    "id": 1794405974409,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793926121544",
+    "details": "Sumber RSS kustom dihapus: Buddhist RSS Feeds: A way to get free of the social media bubble",
+    "created_at": "2026-11-11T14:06:14.409Z"
+  },
+  {
+    "id": 1794405948408,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-buddhistdoor-global",
+    "details": "Sumber RSS bawaan dihapus: Buddhistdoor Global",
+    "created_at": "2026-11-11T14:05:48.408Z"
+  },
+  {
+    "id": 1794405934175,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-buddhism-now",
+    "details": "Sumber RSS bawaan dihapus: Buddhism Now",
+    "created_at": "2026-11-11T14:05:34.175Z"
+  },
+  {
+    "id": 1794405796454,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "1793163416319",
+    "details": "Memperbarui berita ID: 1793163416319",
+    "created_at": "2026-11-11T14:03:16.454Z"
+  },
+  {
+    "id": 1794405576140,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794373575596-u82ce",
+    "details": "Artikel diterbitkan: Good Begets Good: Buddhis Apologies for Merit in Medieval China, ca. 580",
+    "created_at": "2026-11-11T13:59:36.140Z"
+  },
+  {
+    "id": 1794405384893,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-11T13:56:24.893Z"
+  },
+  {
+    "id": 1794388176818,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-11T09:09:36.818Z"
+  },
+  {
+    "id": 1794373577921,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "10 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-11T05:06:17.921Z"
+  },
+  {
+    "id": 1794353607628,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "10 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-10T23:33:27.628Z"
+  },
+  {
+    "id": 1794299280760,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator terverifikasi",
+    "created_at": "2026-11-10T08:28:00.760Z"
+  },
+  {
+    "id": 1794297544447,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-10T07:59:04.447Z"
+  },
+  {
+    "id": 1794297210581,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-10T07:53:30.581Z"
+  },
+  {
+    "id": 1794284661250,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-10T04:24:21.250Z"
+  },
+  {
+    "id": 1794284649919,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794137825956-h63el",
+    "details": "Artikel diterbitkan: Kata-Kata Orang Suci: Menyelami Kerendahan Hati dan Ajaran Shinran Shonin Bersama Penyair Hiromi Ito",
+    "created_at": "2026-11-10T04:24:09.919Z"
+  },
+  {
+    "id": 1794284021909,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794284006638-w5poa",
+    "details": "Artikel diterbitkan: Dhammanīti, Dhamma Kebijaksanaan Published",
+    "created_at": "2026-11-10T04:13:41.909Z"
+  },
+  {
+    "id": 1794284010893,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "10 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-10T04:13:30.893Z"
+  },
+  {
+    "id": 1794283875159,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-10T04:11:15.160Z"
+  },
+  {
+    "id": 1794283853572,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "10 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-10T04:10:53.572Z"
+  },
+  {
+    "id": 1794282042664,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794282042661_herry.webp",
+    "details": "Upload berkas leaders: herry.webp (64 KB, driver: local)",
+    "created_at": "2026-11-10T03:40:42.664Z"
+  },
+  {
+    "id": 1794281546924,
+    "user_id": 1,
+    "username": "Admin Manual",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "3 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-10T03:32:26.924Z"
+  },
+  {
+    "id": 1794281436264,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794272633417-b2109",
+    "details": "Artikel diterbitkan: Dharma Storybooks Website",
+    "created_at": "2026-11-10T03:30:36.264Z"
+  },
+  {
+    "id": 1794281365494,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-10T03:29:25.494Z"
+  },
+  {
+    "id": 1794281349781,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794272634302-g7dy9",
+    "details": "Artikel diterbitkan: Childers’ On Sandhi in Pali Published",
+    "created_at": "2026-11-10T03:29:09.781Z"
+  },
+  {
+    "id": 1794281300974,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-tricycle-the-buddhist-review",
+    "details": "Sumber RSS bawaan diperbarui: Tricycle: The Buddhist Review (Official)",
+    "created_at": "2026-11-10T03:28:20.974Z"
+  },
+  {
+    "id": 1794273003644,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "10 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-10T01:10:03.644Z"
+  },
+  {
+    "id": 1794244394678,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794071059644-yfya2",
+    "details": "Berita dihapus dari daftar terbit",
+    "created_at": "2026-11-09T17:13:14.678Z"
+  },
+  {
+    "id": 1794244330301,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794243967650-fbxwx",
+    "details": "Artikel diterbitkan: New Lion’s Roar Program Beasiswa seeks to amplify Asian voices",
+    "created_at": "2026-11-09T17:12:10.301Z"
+  },
+  {
+    "id": 1794244198874,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "builtin-tricycle-the-buddhist-review",
+    "details": "Sumber RSS bawaan diperbarui: Tricycle: The Buddhist Review (Official)",
+    "created_at": "2026-11-09T17:09:58.874Z"
+  },
+  {
+    "id": 1794244011745,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-09T17:06:51.745Z"
+  },
+  {
+    "id": 1794244000635,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794243966742-vl1uu",
+    "details": "Artikel diterbitkan: Mindful Parenting Techniques for Parents of Babies",
+    "created_at": "2026-11-09T17:06:40.635Z"
+  },
+  {
+    "id": 1794243992792,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794243965795-5ub45",
+    "details": "Artikel diterbitkan: Thay’s Continuation",
+    "created_at": "2026-11-09T17:06:32.792Z"
+  },
+  {
+    "id": 1794243973246,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "10 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-09T17:06:13.246Z"
+  },
+  {
+    "id": 1794238179285,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "2 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-09T15:29:39.285Z"
+  },
+  {
+    "id": 1794216124233,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_WARTA_DUNIA_SETTINGS",
+    "entity_type": "SETTINGS",
+    "entity_id": "GLOBAL",
+    "details": "Pengaturan Warta Dunia AI diperbarui: interval=6j, auto=true",
+    "created_at": "2026-11-09T09:22:04.233Z"
+  },
+  {
+    "id": 1794216048893,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-09T09:20:48.893Z"
+  },
+  {
+    "id": 1794215180151,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "12 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-09T09:06:20.151Z"
+  },
+  {
+    "id": 1794202615858,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-09T05:36:55.858Z"
+  },
+  {
+    "id": 1794202526903,
+    "user_id": 1,
+    "username": "admin",
+    "action": "BULK_DELETE_ARTICLES",
+    "entity_type": "ARTICLE",
+    "entity_id": "MULTIPLE",
+    "details": "Menghapus simultan 3 berita",
+    "created_at": "2026-11-09T05:35:26.903Z"
+  },
+  {
+    "id": 1794202488716,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-09T05:34:48.716Z"
+  },
+  {
+    "id": 1794202467698,
+    "user_id": 1,
+    "username": "admin",
+    "action": "BULK_DELETE_ARTICLES",
+    "entity_type": "ARTICLE",
+    "entity_id": "MULTIPLE",
+    "details": "Menghapus simultan 27 berita",
+    "created_at": "2026-11-09T05:34:27.698Z"
+  },
+  {
+    "id": 1794201057972,
+    "user_id": 1,
+    "username": "admin",
+    "action": "BULK_DELETE_ARTICLES",
+    "entity_type": "ARTICLE",
+    "entity_id": "MULTIPLE",
+    "details": "Menghapus simultan 1 berita",
+    "created_at": "2026-11-09T05:10:57.972Z"
+  },
+  {
+    "id": 1794200921036,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794094284187-ga9fv",
+    "details": "Menghapus berita ID: wbn-live-1794094284187-ga9fv",
+    "created_at": "2026-11-09T05:08:41.036Z"
+  },
+  {
+    "id": 1794200882067,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-09T05:08:02.067Z"
+  },
+  {
+    "id": 1794193040373,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794064822426-xz5yy",
+    "details": "Menghapus berita ID: wbn-live-1794064822426-xz5yy",
+    "created_at": "2026-11-09T02:57:20.373Z"
+  },
+  {
+    "id": 1794193035186,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794064822426-xz5yy",
+    "details": "Menghapus berita ID: wbn-live-1794064822426-xz5yy",
+    "created_at": "2026-11-09T02:57:15.186Z"
+  },
+  {
+    "id": 1794192658793,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794137826915-hssyw",
+    "details": "Menghapus berita ID: wbn-live-1794137826915-hssyw",
+    "created_at": "2026-11-09T02:50:58.793Z"
+  },
+  {
+    "id": 1794192655939,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794137826915-hssyw",
+    "details": "Menghapus berita ID: wbn-live-1794137826915-hssyw",
+    "created_at": "2026-11-09T02:50:55.939Z"
+  },
+  {
+    "id": 1794192652014,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794094284187-ga9fv",
+    "details": "Menghapus berita ID: wbn-live-1794094284187-ga9fv",
+    "created_at": "2026-11-09T02:50:52.014Z"
+  },
+  {
+    "id": 1794192645988,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794137826915-hssyw",
+    "details": "Menghapus berita ID: wbn-live-1794137826915-hssyw",
+    "created_at": "2026-11-09T02:50:45.988Z"
+  },
+  {
+    "id": 1794192641795,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-live-1794137826915-hssyw",
+    "details": "Menghapus berita ID: wbn-live-1794137826915-hssyw",
+    "created_at": "2026-11-09T02:50:41.795Z"
+  },
+  {
+    "id": 1794192561240,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_ALL_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "7 artikel diterbitkan sekaligus",
+    "created_at": "2026-11-09T02:49:21.240Z"
+  },
+  {
+    "id": 1794137827800,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "4 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-08T11:37:07.800Z"
+  },
+  {
+    "id": 1794094284627,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-07T23:31:24.627Z"
+  },
+  {
+    "id": 1794071071799,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1794071059644-yfya2",
+    "details": "Artikel diterbitkan: Upacara Agung Pembukaan Retret Musim Hujan (Vassa) 2026–2027 di Biara Plum Village Prancis",
+    "created_at": "2026-11-07T17:04:31.799Z"
+  },
+  {
+    "id": 1794071060999,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "3 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-07T17:04:20.999Z"
+  },
+  {
+    "id": 1794070905829,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-07T17:01:45.829Z"
+  },
+  {
+    "id": 1794070897357,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-07T17:01:37.357Z"
+  },
+  {
+    "id": 1794070879419,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-07T17:01:19.419Z"
+  },
+  {
+    "id": 1794070805919,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_ALL_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "6 artikel diterbitkan sekaligus",
+    "created_at": "2026-11-07T17:00:05.919Z"
+  },
+  {
+    "id": 1794070713455,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-07T16:58:33.455Z"
+  },
+  {
+    "id": 1794070281286,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793994577750-rcac9",
+    "details": "Artikel diterbitkan: Mindful Parenting Techniques for Parents of Babies",
+    "created_at": "2026-11-07T16:51:21.286Z"
+  },
+  {
+    "id": 1794070226369,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793994575862-g4zko",
+    "details": "Artikel diterbitkan: Thay’s Continuation",
+    "created_at": "2026-11-07T16:50:26.369Z"
+  },
+  {
+    "id": 1794070167122,
+    "user_id": 1,
+    "username": "admin",
+    "action": "UPLOAD_FILE",
+    "entity_type": "FILE",
+    "entity_id": "1794070167119_rundown_baksos_waisak_2024.pdf",
+    "details": "Upload berkas pdf: RUNDOWN BAKSOS WAISAK 2024.pdf (615 KB, driver: local)",
+    "created_at": "2026-11-07T16:49:27.122Z"
+  },
+  {
+    "id": 1794069368025,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-07T16:36:08.025Z"
+  },
+  {
+    "id": 1794069313732,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-07T16:35:13.732Z"
+  },
+  {
+    "id": 1794068950156,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil via JWT",
+    "created_at": "2026-11-07T16:29:10.156Z"
+  },
+  {
+    "id": 1794067857289,
+    "user_id": 1,
+    "username": "admin",
+    "action": "LOGIN",
+    "entity_type": "USER",
+    "entity_id": "1",
+    "details": "Login Super Administrator berhasil",
+    "created_at": "2026-11-07T16:10:57.289Z"
+  },
+  {
+    "id": 1794067196529,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-07T15:59:56.529Z"
+  },
+  {
+    "id": 1794064823435,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "3 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-07T15:20:23.435Z"
+  },
+  {
+    "id": 1793994579087,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "3 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-06T19:49:39.087Z"
+  },
+  {
+    "id": 1793966781291,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-06T12:06:21.291Z"
+  },
+  {
+    "id": 1793966773560,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-06T12:06:13.560Z"
+  },
+  {
+    "id": 1793966762194,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T12:06:02.194Z"
+  },
+  {
+    "id": 1793966751725,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T12:05:51.725Z"
+  },
+  {
+    "id": 1793966724454,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T12:05:24.454Z"
+  },
+  {
+    "id": 1793966694822,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-06T12:04:54.822Z"
+  },
+  {
+    "id": 1793966674110,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T12:04:34.110Z"
+  },
+  {
+    "id": 1793966667546,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1792987024254-hzayg",
+    "details": "Berita dihapus dari daftar terbit",
+    "created_at": "2026-11-06T12:04:27.546Z"
+  },
+  {
+    "id": 1793966564444,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793966549652-dqby2",
+    "details": "Artikel diterbitkan: ‘Ananta: Spirit of Coltrane’",
+    "created_at": "2026-11-06T12:02:44.444Z"
+  },
+  {
+    "id": 1793966551071,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "3 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-06T12:02:31.071Z"
+  },
+  {
+    "id": 1793931435922,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T02:17:15.922Z"
+  },
+  {
+    "id": 1793931435920,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T02:17:15.920Z"
+  },
+  {
+    "id": 1793931380055,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T02:16:20.055Z"
+  },
+  {
+    "id": 1793930529780,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T02:02:09.780Z"
+  },
+  {
+    "id": 1793930529775,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T02:02:09.775Z"
+  },
+  {
+    "id": 1793930476217,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T02:01:16.217Z"
+  },
+  {
+    "id": 1793929018610,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T01:36:58.610Z"
+  },
+  {
+    "id": 1793928968067,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T01:36:08.067Z"
+  },
+  {
+    "id": 1793928959444,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T01:35:59.444Z"
+  },
+  {
+    "id": 1793928959440,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T01:35:59.440Z"
+  },
+  {
+    "id": 1793928934446,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T01:35:34.446Z"
+  },
+  {
+    "id": 1793928629833,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-06T01:30:29.833Z"
+  },
+  {
+    "id": 1793928525972,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T01:28:45.972Z"
+  },
+  {
+    "id": 1793928482621,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T01:28:02.621Z"
+  },
+  {
+    "id": 1793928469936,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T01:27:49.936Z"
+  },
+  {
+    "id": 1793928050972,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-06T01:20:50.972Z"
+  },
+  {
+    "id": 1793927958543,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-06T01:19:18.543Z"
+  },
+  {
+    "id": 1793927946328,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-06T01:19:06.328Z"
+  },
+  {
+    "id": 1793926149271,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_ALL_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "4 artikel diterbitkan sekaligus",
+    "created_at": "2026-11-06T00:49:09.271Z"
+  },
+  {
+    "id": 1793926134950,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "4 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-06T00:48:54.950Z"
+  },
+  {
+    "id": 1793926121549,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793926121544",
+    "details": "Sumber RSS ditambahkan: Buddhist RSS Feeds: A way to get free of the social media bubble",
+    "created_at": "2026-11-06T00:48:41.549Z"
+  },
+  {
+    "id": 1793925792948,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793925783905-iu22j",
+    "details": "Artikel diterbitkan: The most overlooked taste in the world",
+    "created_at": "2026-11-06T00:43:12.948Z"
+  },
+  {
+    "id": 1793925784308,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-06T00:43:04.308Z"
+  },
+  {
+    "id": 1793925771253,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_ALL_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "18 artikel diterbitkan sekaligus",
+    "created_at": "2026-11-06T00:42:51.253Z"
+  },
+  {
+    "id": 1793925268866,
+    "user_id": 1,
+    "username": "admin",
+    "action": "REJECT_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793923596605-c4ix0",
+    "details": "Artikel ditolak: The most overlooked taste in the world",
+    "created_at": "2026-11-06T00:34:28.866Z"
+  },
+  {
+    "id": 1793925207414,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793718435815-5ol4u",
+    "details": "Artikel diterbitkan: Menerima Kehidupan Apa Adanya: Seni Melepaskan Penolakan Batin dan Menemukan Kedamaian",
+    "created_at": "2026-11-06T00:33:27.414Z"
+  },
+  {
+    "id": 1793924007117,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793718435851-mr8qv",
+    "details": "Artikel diterbitkan: Koan di Tengah Konflik: Ajaran Zen dan Jalan Tengah dalam Menghadapi Perselisihan Duniawi",
+    "created_at": "2026-11-06T00:13:27.117Z"
+  },
+  {
+    "id": 1793923907643,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793543720141-v4zsm",
+    "details": "Artikel diterbitkan: From the Academy: Sutras",
+    "created_at": "2026-11-06T00:11:47.643Z"
+  },
+  {
+    "id": 1793923757895,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-wbn-1",
+    "details": "Menghapus berita ID: wbn-wbn-1",
+    "created_at": "2026-11-06T00:09:17.895Z"
+  },
+  {
+    "id": 1793923748709,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-wbn-1",
+    "details": "Menghapus berita ID: wbn-wbn-1",
+    "created_at": "2026-11-06T00:09:08.709Z"
+  },
+  {
+    "id": 1793923744650,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "wbn-wbn-1",
+    "details": "Menghapus berita ID: wbn-wbn-1",
+    "created_at": "2026-11-06T00:09:04.650Z"
+  },
+  {
+    "id": 1793923738018,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793923596014-smc58",
+    "details": "Artikel diterbitkan: A Brief History of Chinese Lay Ajaran Sang Buddha: From 1st Century B.C.E. to 13th Century A.C.E.",
+    "created_at": "2026-11-06T00:08:58.018Z"
+  },
+  {
+    "id": 1793923598143,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "4 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-06T00:06:38.143Z"
+  },
+  {
+    "id": 1793923570435,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793923570434",
+    "details": "Sumber RSS ditambahkan: The Open Buddhist University | Content",
+    "created_at": "2026-11-06T00:06:10.435Z"
+  },
+  {
+    "id": 1793923322364,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793793112631-9xui9",
+    "details": "Artikel diterbitkan: Meditasi Pagi: Melatih Diri Sendiri Sebelum Menuntun Orang Lain dalam Kebaikan",
+    "created_at": "2026-11-06T00:02:02.364Z"
+  },
+  {
+    "id": 1793923305295,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793896235354-4uisj",
+    "details": "Artikel diterbitkan: Childers’ On Sandhi in Pali Published",
+    "created_at": "2026-11-06T00:01:45.295Z"
+  },
+  {
+    "id": 1793896267292,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793793112596-jx3w4",
+    "details": "Artikel diterbitkan: Menemukan Cara Terbaik Hidup Mandiri: Menelaah Sutra Bhaddekaratta Menuju Kedamaian Batin",
+    "created_at": "2026-11-05T16:31:07.292Z"
+  },
+  {
+    "id": 1793896258993,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793881415876-97ozd",
+    "details": "Artikel diterbitkan: Catatan Hojoki: Refleksi Pertapa Kamo no Chomei Mengenai Ketenteraman dalam Kesunyian Hidup",
+    "created_at": "2026-11-05T16:30:58.993Z"
+  },
+  {
+    "id": 1793896253899,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793896234419-8l3x5",
+    "details": "Artikel diterbitkan: Dharma Storybooks Website",
+    "created_at": "2026-11-05T16:30:53.899Z"
+  },
+  {
+    "id": 1793896247554,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793896234898-6jln4",
+    "details": "Artikel diterbitkan: Dhammanīti, Dhamma Kebijaksanaan Published",
+    "created_at": "2026-11-05T16:30:47.554Z"
+  },
+  {
+    "id": 1793896236198,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "4 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-05T16:30:36.198Z"
+  },
+  {
+    "id": 1793896223444,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793896223442",
+    "details": "Sumber RSS ditambahkan: dharma-records.buddhasasana.net",
+    "created_at": "2026-11-05T16:30:23.444Z"
+  },
+  {
+    "id": 1793895989734,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793895989731",
+    "details": "Sumber RSS ditambahkan: Situs Buddhis Terpercaya",
+    "created_at": "2026-11-05T16:26:29.734Z"
+  },
+  {
+    "id": 1793895831628,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_WARTA_DUNIA_SETTINGS",
+    "entity_type": "SETTINGS",
+    "entity_id": "GLOBAL",
+    "details": "Pengaturan Warta Dunia AI diperbarui: interval=6j, auto=true",
+    "created_at": "2026-11-05T16:23:51.628Z"
+  },
+  {
+    "id": 1793895773264,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-05T16:22:53.264Z"
+  },
+  {
+    "id": 1793895689843,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-05T16:21:29.843Z"
+  },
+  {
+    "id": 1793895421464,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "SET_GEMINI_API_KEY",
+    "entity_type": "SETTINGS",
+    "entity_id": "GLOBAL",
+    "details": "Gemini API Key diperbarui",
+    "created_at": "2026-11-05T16:17:01.464Z"
+  },
+  {
+    "id": 1793895176343,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "DELETE_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793895167462",
+    "details": "Sumber RSS dihapus",
+    "created_at": "2026-11-05T16:12:56.343Z"
+  },
+  {
+    "id": 1793895167464,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793895167462",
+    "details": "Sumber RSS ditambahkan: Situs Buddhis Terpercaya",
+    "created_at": "2026-11-05T16:12:47.464Z"
+  },
+  {
+    "id": 1793881416061,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "2 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-05T12:23:36.061Z"
+  },
+  {
+    "id": 1793862402483,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-05T07:06:42.483Z"
+  },
+  {
+    "id": 1793793112633,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "2 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-04T11:51:52.633Z"
+  },
+  {
+    "id": 1793765709505,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-04T04:15:09.505Z"
+  },
+  {
+    "id": 1793765671231,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-11-04T04:14:31.231Z"
+  },
+  {
+    "id": 1793765656989,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-11-04T04:14:16.989Z"
+  },
+  {
+    "id": 1793765636583,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-04T04:13:56.583Z"
+  },
+  {
+    "id": 1793765490675,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-04T04:11:30.675Z"
+  },
+  {
+    "id": 1793765352415,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-04T04:09:12.415Z"
+  },
+  {
+    "id": 1793765143329,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-11-04T04:05:43.329Z"
+  },
+  {
+    "id": 1793764814221,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793294275108-4niae",
+    "details": "Artikel diterbitkan: Morning Meditation — Have you eaten breakfast?",
+    "created_at": "2026-11-04T04:00:14.221Z"
+  },
+  {
+    "id": 1793764805355,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "wbn-live-1793209656450-jzg5a",
+    "details": "Artikel diterbitkan: Morning meditation — It’s Sometimes Easy.",
+    "created_at": "2026-11-04T04:00:05.355Z"
+  },
+  {
+    "id": 1793742706551,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-03T21:51:46.551Z"
+  },
+  {
+    "id": 1793718435854,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "5 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-03T15:07:15.854Z"
+  },
+  {
+    "id": 1793702439190,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-11-03T10:40:39.190Z"
+  },
+  {
+    "id": 1793543720180,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "2 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-11-01T14:35:20.180Z"
+  },
+  {
+    "id": 1793450894102,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "2 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-10-31T12:48:14.102Z"
+  },
+  {
+    "id": 1793361923713,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "3 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-10-30T12:05:23.713Z"
+  },
+  {
+    "id": 1793317882776,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-10-29T23:51:22.776Z"
+  },
+  {
+    "id": 1793294275123,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-10-29T17:17:55.123Z"
+  },
+  {
+    "id": 1793209656475,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "1 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-10-28T17:47:36.475Z"
+  },
+  {
+    "id": 1793166165098,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-10-28T05:42:45.098Z"
+  },
+  {
+    "id": 1793164002366,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-28T05:06:42.366Z"
+  },
+  {
+    "id": 1793163524976,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-10-28T04:58:44.976Z"
+  },
+  {
+    "id": 1793163517891,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-28T04:58:37.891Z"
+  },
+  {
+    "id": 1793163416358,
+    "user_id": 1,
+    "username": "Brilian Moktar, S.E., M.M. (DPD WALUBI Sumatera Utara)",
+    "action": "CREATE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "1793163416319",
+    "details": "Membuat berita baru: AMANAH DAYA NUSANTARA",
+    "created_at": "2026-10-28T04:56:56.358Z"
+  },
+  {
+    "id": 1793157422606,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "ADD_RSS_SOURCE",
+    "entity_type": "SETTINGS",
+    "entity_id": "custom-1793157422606",
+    "details": "Sumber RSS ditambahkan: Buddhist Channel",
+    "created_at": "2026-10-28T03:17:02.606Z"
+  },
+  {
+    "id": 1793108450236,
+    "user_id": 1,
+    "username": "AutoScheduler",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "3 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-10-27T13:40:50.236Z"
+  },
+  {
+    "id": 1793022757133,
+    "user_id": 1,
+    "username": "admin",
+    "action": "APPROVE_ALL_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "2 artikel diterbitkan sekaligus",
+    "created_at": "2026-10-26T13:52:37.133Z"
+  },
+  {
+    "id": 1793022301359,
+    "user_id": 1,
+    "username": "admin",
+    "action": "FETCH_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "2 berita baru masuk antrian persetujuan admin",
+    "created_at": "2026-10-26T13:45:01.359Z"
+  },
+  {
+    "id": 1792998528330,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-26T07:08:48.330Z"
+  },
+  {
+    "id": 1792990856273,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-26T05:00:56.273Z"
+  },
+  {
+    "id": 1792990846121,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-26T05:00:46.121Z"
+  },
+  {
+    "id": 1792987563078,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-26T04:06:03.078Z"
+  },
+  {
+    "id": 1792987563064,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-26T04:06:03.064Z"
+  },
+  {
+    "id": 1792987553537,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-10-26T04:05:53.537Z"
+  },
+  {
+    "id": 1792987540288,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-10-26T04:05:40.288Z"
+  },
+  {
+    "id": 1792987518584,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-26T04:05:18.584Z"
+  },
+  {
+    "id": 1792987510752,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-10-26T04:05:10.752Z"
+  },
+  {
+    "id": 1792987492845,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-26T04:04:52.845Z"
+  },
+  {
+    "id": 1792987024255,
+    "user_id": 1,
+    "username": "AI System",
+    "action": "SYNC_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "Sinkronisasi AI berhasil: 12 berita baru dari 6 sumber internasional",
+    "created_at": "2026-10-26T03:57:04.255Z"
+  },
+  {
+    "id": 1792983493675,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-26T02:58:13.675Z"
+  },
+  {
+    "id": 1792983493674,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-26T02:58:13.674Z"
+  },
+  {
+    "id": 1792983493670,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-26T02:58:13.670Z"
+  },
+  {
+    "id": 1792862147398,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: NONAKTIF",
+    "created_at": "2026-10-24T17:15:47.398Z"
+  },
+  {
+    "id": 1792862126334,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MAINTENANCE_MODE",
+    "entity_type": "SETTINGS",
+    "entity_id": "MAINTENANCE",
+    "details": "Mengubah status maintenance: AKTIF",
+    "created_at": "2026-10-24T17:15:26.334Z"
+  },
+  {
+    "id": 1792861194952,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_WORLD_BUDDHIST_NEWS",
+    "entity_type": "NEWS",
+    "entity_id": "GLOBAL",
+    "details": "Memperbarui data berita Buddhis dunia AI",
+    "created_at": "2026-10-24T16:59:54.952Z"
+  },
+  {
+    "id": 1792860286609,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-24T16:44:46.609Z"
+  },
+  {
+    "id": 1792860286605,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-24T16:44:46.605Z"
+  },
+  {
+    "id": 1792860150629,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-24T16:42:30.629Z"
+  },
+  {
+    "id": 1792860145439,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-24T16:42:25.439Z"
+  },
+  {
+    "id": 1792859285872,
+    "user_id": 1,
+    "username": "walubi_4dm1n",
+    "action": "UPDATE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "7648",
+    "details": "Memperbarui berita ID: 7648",
+    "created_at": "2026-10-24T16:28:05.872Z"
+  },
+  {
+    "id": 1792859269982,
+    "user_id": 1,
+    "username": "walubi_4dm1n",
+    "action": "UPDATE_ARTICLE",
+    "entity_type": "ARTICLE",
+    "entity_id": "7870",
+    "details": "Memperbarui berita ID: 7870",
+    "created_at": "2026-10-24T16:27:49.982Z"
+  },
+  {
+    "id": 1792858095687,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-24T16:08:15.687Z"
+  },
+  {
+    "id": 1792857831017,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-24T16:03:51.017Z"
+  },
+  {
+    "id": 1792857668367,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-24T16:01:08.367Z"
+  },
+  {
+    "id": 1792857569504,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-24T15:59:29.504Z"
+  },
+  {
+    "id": 1792856244794,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-24T15:37:24.794Z"
+  },
+  {
+    "id": 1792855939758,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-24T15:32:19.758Z"
+  },
+  {
+    "id": 1792854800039,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_MENU_TITLES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MENUS",
+    "details": "Mengubah judul label menu navigasi",
+    "created_at": "2026-10-24T15:13:20.039Z"
+  },
+  {
+    "id": 1792830173909,
+    "user_id": 1,
+    "username": "Admin",
+    "action": "UPDATE_SITE_MODULES",
+    "entity_type": "SETTINGS",
+    "entity_id": "MODULES",
+    "details": "Mengubah konfigurasi On/Off modul",
+    "created_at": "2026-10-24T08:22:53.909Z"
+  },
+  {
+    "id": 1,
+    "username": "System",
+    "action": "INIT",
+    "entity_type": "SYSTEM",
+    "entity_id": "1",
+    "details": "Sistem database terpadu DPP WALUBI berhasil diinisialisasi",
+    "created_at": "2026-10-24T08:14:38.948Z"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "custom-1794410772757",
+    "name": "Daily Sutta Reading",
+    "shortSource": "Daily Sutta Reading",
+    "feedUrl": "https://daily.readingfaithfully.org/rss",
+    "url": "https://daily.readingfaithfully.org",
+    "sourceUrl": "https://daily.readingfaithfully.org",
+    "description": "Meeting the Buddha Every Day",
+    "country": "Global",
+    "flag": "🌍",
+    "region": "Global",
+    "countryCode": "UN",
+    "isCustom": true,
+    "isBuiltIn": false,
+    "addedAt": "2026-11-11T15:26:12.757Z"
+  },
+  {
+    "id": "custom-1794410810932",
+    "name": "Pariyati",
+    "shortSource": "Pariyati",
+    "feedUrl": "http://feeds.pariyatti.org/dwob",
+    "url": "https://pariyatti.org/pages/daily-words",
+    "sourceUrl": "https://pariyatti.org/pages/daily-words",
+    "description": "The Daily Words of the Buddha is a free service of Pariyatti, available by email, XML-RSS, and on the Web via our website, https://pariyatti.org",
+    "country": "Global",
+    "flag": "🌍",
+    "region": "Global",
+    "countryCode": "UN",
+    "isCustom": true,
+    "isBuiltIn": false,
+    "addedAt": "2026-11-11T15:26:50.932Z"
+  }
+]

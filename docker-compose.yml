@@ -1,0 +1,72 @@
+# =====================================================================
+# DOCKER COMPOSE - PORTAL RESMI DPP WALUBI
+# Orchestrator: Node.js Express Server + MySQL 8.0 Relational DB
+# =====================================================================
+
+version: '3.8'
+
+services:
+  # ── Backend & Frontend SPA Runner ──────────────────────────────────
+  walubi-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: walubi-portal-app
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - NODE_ENV=production
+      - DB_HOST=walubi-db
+      - DB_PORT=3306
+      - DB_USER=walubi_user
+      - DB_PASSWORD=walubi_secure_pass
+      - DB_NAME=walubi_db
+      - JWT_SECRET=WALUBI_PRODUCTION_SECURE_TOKEN_KEY_2026_CHANGEME
+    volumes:
+      - ./public/uploads:/app/public/uploads
+      - ./server/data:/app/server/data
+      - ./server/backups:/app/server/backups
+    depends_on:
+      walubi-db:
+        condition: service_healthy
+    networks:
+      - walubi-net
+
+  # ── Database MySQL 8.0 ─────────────────────────────────────────────
+  walubi-db:
+    image: mysql:8.0
+    container_name: walubi-mysql
+    restart: unless-stopped
+    command: >
+      --default-authentication-plugin=mysql_native_password
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_unicode_ci
+      --max_allowed_packet=64M
+    environment:
+      - MYSQL_DATABASE=walubi_db
+      - MYSQL_USER=walubi_user
+      - MYSQL_PASSWORD=walubi_secure_pass
+      - MYSQL_ROOT_PASSWORD=walubi_root_secure_pass
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./database/walubi_database.sql:/docker-entrypoint-initdb.d/01_init.sql:ro
+    ports:
+      - "127.0.0.1:3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-pwalubi_root_secure_pass"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+    networks:
+      - walubi-net
+
+networks:
+  walubi-net:
+    driver: bridge
+
+volumes:
+  mysql_data:
+    driver: local
